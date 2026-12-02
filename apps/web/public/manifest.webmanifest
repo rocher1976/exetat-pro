@@ -1,0 +1,10 @@
+{
+  "name": "EXETAT — Préparation à l'Examen d'État",
+  "short_name": "EXETAT",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14532d",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

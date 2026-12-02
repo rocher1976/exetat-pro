@@ -1,0 +1,16 @@
+{
+  "name": "exetat",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "db:up": "docker compose up -d db",
+    "db:migrate": "pnpm --filter @exetat/db migrate",
+    "db:seed": "pnpm --filter @exetat/db seed",
+    "dev": "pnpm -r --parallel --filter @exetat/api --filter @exetat/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "setup": "pnpm install && pnpm db:migrate && pnpm db:seed"
+  }
+}

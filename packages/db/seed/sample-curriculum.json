@@ -1,0 +1,46 @@
+{
+  "format": "exetat.curriculum/v1",
+  "sample": true,
+  "framework": { "code": "RDC-PN-SAMPLE", "title": { "fr": "[SAMPLE] Programme national RDC (données d'exemple)", "en": "[SAMPLE] DRC national programme (example data)" }, "effectiveFrom": "2024-09-01" },
+  "levels": [
+    { "code": "3H", "title": { "fr": "[SAMPLE] 3e Humanités", "en": "[SAMPLE] Year 3 (upper secondary)" } },
+    { "code": "4H", "title": { "fr": "[SAMPLE] 4e Humanités", "en": "[SAMPLE] Year 4 (upper secondary)" } }
+  ],
+  "tracks": [
+    { "code": "SCI", "title": { "fr": "[SAMPLE] Section scientifique", "en": "[SAMPLE] Science section" } },
+    { "code": "SCI-BC", "parent": "SCI", "title": { "fr": "[SAMPLE] Option Biologie-Chimie", "en": "[SAMPLE] Biology-Chemistry" },
+      "subjects": [ { "subject": "MATH", "coefficient": 3 }, { "subject": "PHYS", "coefficient": 3 }, { "subject": "CHIM", "coefficient": 5 } ] },
+    { "code": "SCI-MP", "parent": "SCI", "title": { "fr": "[SAMPLE] Option Math-Physique", "en": "[SAMPLE] Maths-Physics" },
+      "subjects": [ { "subject": "MATH", "coefficient": 6 }, { "subject": "PHYS", "coefficient": 5 }, { "subject": "CHIM", "coefficient": 2 } ] }
+  ],
+  "subjects": [
+    { "code": "MATH", "title": { "fr": "[SAMPLE] Mathématiques", "en": "[SAMPLE] Mathematics" }, "units": [
+      { "code": "MATH.4H.ANA", "level": "4H", "title": { "fr": "[SAMPLE] Analyse", "en": "[SAMPLE] Calculus" }, "topics": [
+        { "code": "MATH.4H.ANA.DER", "title": { "fr": "[SAMPLE] Dérivées", "en": "[SAMPLE] Derivatives" }, "objectives": [
+          { "code": "MATH.4H.ANA.01", "title": { "fr": "[SAMPLE] Calculer la dérivée d'une fonction polynôme", "en": "[SAMPLE] Differentiate a polynomial" } },
+          { "code": "MATH.4H.ANA.02", "title": { "fr": "[SAMPLE] Interpréter la dérivée comme pente de la tangente", "en": "[SAMPLE] Derivative as tangent slope" } }
+        ] }
+      ] },
+      { "code": "MATH.3H.GEO", "level": "3H", "title": { "fr": "[SAMPLE] Géométrie", "en": "[SAMPLE] Geometry" }, "topics": [
+        { "code": "MATH.3H.GEO.TRI", "title": { "fr": "[SAMPLE] Triangles", "en": "[SAMPLE] Triangles" }, "objectives": [
+          { "code": "MATH.3H.GEO.01", "title": { "fr": "[SAMPLE] Appliquer le théorème de Pythagore", "en": "[SAMPLE] Apply Pythagoras' theorem" } }
+        ] }
+      ] }
+    ] },
+    { "code": "PHYS", "title": { "fr": "[SAMPLE] Physique", "en": "[SAMPLE] Physics" }, "units": [
+      { "code": "PHYS.4H.MEC", "level": "4H", "title": { "fr": "[SAMPLE] Mécanique", "en": "[SAMPLE] Mechanics" }, "topics": [
+        { "code": "PHYS.4H.MEC.CIN", "title": { "fr": "[SAMPLE] Cinématique", "en": "[SAMPLE] Kinematics" }, "objectives": [
+          { "code": "PHYS.4H.MEC.01", "title": { "fr": "[SAMPLE] Utiliser l'équation de la chute libre", "en": "[SAMPLE] Use the free-fall equation" } }
+        ] }
+      ] }
+    ] },
+    { "code": "CHIM", "title": { "fr": "[SAMPLE] Chimie", "en": "[SAMPLE] Chemistry" }, "units": [
+      { "code": "CHIM.4H.ACI", "level": "4H", "title": { "fr": "[SAMPLE] Acides et bases", "en": "[SAMPLE] Acids and bases" }, "topics": [
+        { "code": "CHIM.4H.ACI.PH", "title": { "fr": "[SAMPLE] pH", "en": "[SAMPLE] pH" }, "objectives": [
+          { "code": "CHIM.4H.ACI.01", "title": { "fr": "[SAMPLE] Identifier un acide fort", "en": "[SAMPLE] Identify a strong acid" } },
+          { "code": "CHIM.4H.ACI.02", "title": { "fr": "[SAMPLE] Calculer le pH d'une solution d'acide fort", "en": "[SAMPLE] Compute the pH of a strong acid" } }
+        ] }
+      ] }
+    ] }
+  ]
+}
