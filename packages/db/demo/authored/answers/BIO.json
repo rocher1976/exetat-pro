@@ -1,0 +1,204 @@
+{
+ "answers": [
+  {
+   "id": "BIO-001",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-002",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-003",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-004",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-005",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-006",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-007",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-008",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-009",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-010",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-011",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-012",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-013",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-014",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-015",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-016",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-017",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-018",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-019",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-020",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-021",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-022",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-023",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-024",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-025",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-026",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-027",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-028",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-029",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-030",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-031",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-032",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-033",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-034",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-035",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-036",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-037",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-038",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-039",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "BIO-040",
+   "answer": true,
+   "confidence": "high"
+  }
+ ]
+}

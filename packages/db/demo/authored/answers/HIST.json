@@ -1,0 +1,204 @@
+{
+ "answers": [
+  {
+   "id": "HIST-001",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-002",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-003",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-004",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-005",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-006",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-007",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-008",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-009",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-010",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-011",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-012",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-013",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-014",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-015",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-016",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-017",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-018",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-019",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-020",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-021",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-022",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-023",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-024",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-025",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-026",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-027",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-028",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-029",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-030",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-031",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-032",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-033",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-034",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-035",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-036",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-037",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-038",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-039",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "HIST-040",
+   "answer": false,
+   "confidence": "high"
+  }
+ ]
+}

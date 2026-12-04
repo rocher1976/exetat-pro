@@ -1,0 +1,430 @@
+{
+ "subject": "FRAN",
+ "instructions": "Answer each item. mcq: give the 0-based index of the single best option. tf: true or false.",
+ "items": [
+  {
+   "id": "FRAN-001",
+   "type": "mcq",
+   "stem": "Complétez avec le verbe « faire » au subjonctif présent : « Il faut que tu ___ tes devoirs avant le dîner. »",
+   "options": [
+    "fais",
+    "fasses",
+    "ferais",
+    "feras",
+    "faisais"
+   ]
+  },
+  {
+   "id": "FRAN-002",
+   "type": "mcq",
+   "stem": "Complétez avec le verbe « pouvoir » : « Bien qu'elle ___ venir, Nzuzi reste à la maison. »",
+   "options": [
+    "peut",
+    "pourra",
+    "pouvait",
+    "puisse",
+    "put"
+   ]
+  },
+  {
+   "id": "FRAN-003",
+   "type": "mcq",
+   "stem": "Complétez avec le verbe « croire » au subjonctif présent : « Il faut que nous ___ en nos capacités. »",
+   "options": [
+    "croyions",
+    "croyons",
+    "croirions",
+    "crussions",
+    "croions"
+   ]
+  },
+  {
+   "id": "FRAN-004",
+   "type": "mcq",
+   "stem": "Dans quelle phrase le verbe est-il correctement conjugué au subjonctif présent ?",
+   "options": [
+    "Il faut que vous soyiez à l'heure.",
+    "Il faut que nous ayions du courage.",
+    "Bien qu'il voit le danger, il avance.",
+    "Il faut que tu sais ta leçon.",
+    "Je veux qu'ils aillent au marché de Gambela."
+   ]
+  },
+  {
+   "id": "FRAN-005",
+   "type": "tf",
+   "stem": "Après la locution « il faut que », on emploie le subjonctif."
+  },
+  {
+   "id": "FRAN-006",
+   "type": "mcq",
+   "stem": "Complétez avec le participe passé de « acheter » : « Les mangues que Maman a ___ au marché sont mûres. »",
+   "options": [
+    "acheté",
+    "achetés",
+    "achetées",
+    "achetée",
+    "acheter"
+   ]
+  },
+  {
+   "id": "FRAN-007",
+   "type": "mcq",
+   "stem": "Complétez avec le participe passé de « arriver » : « Mes cousines sont ___ à Matadi hier soir. »",
+   "options": [
+    "arrivées",
+    "arrivé",
+    "arrivés",
+    "arrivée",
+    "arriver"
+   ]
+  },
+  {
+   "id": "FRAN-008",
+   "type": "mcq",
+   "stem": "Complétez avec le participe passé de « laver » : « Elles se sont ___ les mains avant le repas. »",
+   "options": [
+    "lavées",
+    "lavés",
+    "lavée",
+    "laver",
+    "lavé"
+   ]
+  },
+  {
+   "id": "FRAN-009",
+   "type": "mcq",
+   "stem": "Complétez : « Les chansons que j'ai ___ chanter à la chorale de Kisangani étaient belles. »",
+   "options": [
+    "entendues",
+    "entendu",
+    "entendue",
+    "entendus",
+    "entendre"
+   ]
+  },
+  {
+   "id": "FRAN-010",
+   "type": "tf",
+   "stem": "Le participe passé employé avec l'auxiliaire « avoir » s'accorde toujours avec le sujet."
+  },
+  {
+   "id": "FRAN-011",
+   "type": "mcq",
+   "stem": "Dans la phrase « Je pense que Mbuyi réussira l'examen », quelle est la nature de la proposition « que Mbuyi réussira l'examen » ?",
+   "options": [
+    "subordonnée relative",
+    "subordonnée circonstancielle de temps",
+    "subordonnée interrogative indirecte",
+    "subordonnée complétive (conjonctive)",
+    "subordonnée infinitive"
+   ]
+  },
+  {
+   "id": "FRAN-012",
+   "type": "mcq",
+   "stem": "Dans « Le livre que tu m'as prêté est passionnant », quelle est la nature de « que tu m'as prêté » ?",
+   "options": [
+    "subordonnée complétive",
+    "subordonnée circonstancielle de cause",
+    "subordonnée relative",
+    "subordonnée interrogative indirecte",
+    "subordonnée participiale"
+   ]
+  },
+  {
+   "id": "FRAN-013",
+   "type": "mcq",
+   "stem": "« Puisque la pluie tombe sur Kinshasa, le match est reporté. » Que exprime la subordonnée ?",
+   "options": [
+    "le but",
+    "la conséquence",
+    "la concession",
+    "le temps",
+    "la cause"
+   ]
+  },
+  {
+   "id": "FRAN-014",
+   "type": "mcq",
+   "stem": "Dans « Je me demande si le fleuve a débordé », quelle est la nature de « si le fleuve a débordé » ?",
+   "options": [
+    "subordonnée interrogative indirecte",
+    "subordonnée circonstancielle de condition",
+    "subordonnée relative",
+    "subordonnée complétive introduite par « que »",
+    "subordonnée circonstancielle de temps"
+   ]
+  },
+  {
+   "id": "FRAN-015",
+   "type": "tf",
+   "stem": "Dans « Bien qu'il soit fatigué, Kabasele continue de travailler », la subordonnée exprime la concession."
+  },
+  {
+   "id": "FRAN-016",
+   "type": "mcq",
+   "stem": "Mettez au discours indirect : Papa dit : « Je pars demain. »",
+   "options": [
+    "Papa dit que je pars demain.",
+    "Papa dit s'il part demain.",
+    "Papa dit qu'il part demain.",
+    "Papa dit qu'il partait la veille.",
+    "Papa dit : qu'il part demain."
+   ]
+  },
+  {
+   "id": "FRAN-017",
+   "type": "mcq",
+   "stem": "Mado a dit : « Je suis malade aujourd'hui. » Le récit est fait plusieurs jours plus tard. Quelle transformation respecte la concordance des temps ?",
+   "options": [
+    "Mado a dit qu'elle sera malade la veille.",
+    "Mado a dit que j'étais malade ce jour-là.",
+    "Mado a dit si elle était malade ce jour-là.",
+    "Mado a dit qu'elle était malade ce jour-là.",
+    "Mado a dit qu'elle serait malade le lendemain."
+   ]
+  },
+  {
+   "id": "FRAN-018",
+   "type": "mcq",
+   "stem": "Mettez au discours indirect : Le professeur demande aux élèves : « Avez-vous terminé l'exercice ? »",
+   "options": [
+    "Le professeur demande aux élèves qu'ils ont terminé l'exercice.",
+    "Le professeur demande aux élèves avez-vous terminé l'exercice.",
+    "Le professeur demande aux élèves est-ce qu'ils ont terminé l'exercice.",
+    "Le professeur demande aux élèves s'ils avaient terminé l'exercice.",
+    "Le professeur demande aux élèves s'ils ont terminé l'exercice."
+   ]
+  },
+  {
+   "id": "FRAN-019",
+   "type": "mcq",
+   "stem": "Mettez au discours indirect : La mère a ordonné à son fils : « Range ta chambre ! »",
+   "options": [
+    "La mère a ordonné à son fils de ranger sa chambre.",
+    "La mère a ordonné à son fils qu'il range ta chambre.",
+    "La mère a ordonné à son fils de ranger ta chambre.",
+    "La mère a ordonné à son fils qu'il rangeait sa chambre.",
+    "La mère a ordonné à son fils s'il rangeait sa chambre."
+   ]
+  },
+  {
+   "id": "FRAN-020",
+   "type": "tf",
+   "stem": "Quand on passe au discours indirect avec un verbe introducteur au passé, « hier » devient généralement « la veille »."
+  },
+  {
+   "id": "FRAN-021",
+   "type": "mcq",
+   "stem": "Quel est le synonyme de « rapide » ?",
+   "options": [
+    "lent",
+    "prompt",
+    "lourd",
+    "calme",
+    "tardif"
+   ]
+  },
+  {
+   "id": "FRAN-022",
+   "type": "mcq",
+   "stem": "Quel est l'antonyme de « généreux » ?",
+   "options": [
+    "prodigue",
+    "aimable",
+    "riche",
+    "avare",
+    "dépensier"
+   ]
+  },
+  {
+   "id": "FRAN-023",
+   "type": "mcq",
+   "stem": "Quel est l'antonyme de « éphémère » ?",
+   "options": [
+    "passager",
+    "fugace",
+    "durable",
+    "bref",
+    "momentané"
+   ]
+  },
+  {
+   "id": "FRAN-024",
+   "type": "mcq",
+   "stem": "Quel est le synonyme de « perspicace » ?",
+   "options": [
+    "naïf",
+    "bavard",
+    "têtu",
+    "distrait",
+    "clairvoyant"
+   ]
+  },
+  {
+   "id": "FRAN-025",
+   "type": "tf",
+   "stem": "Les verbes « commencer » et « débuter » sont des antonymes."
+  },
+  {
+   "id": "FRAN-026",
+   "type": "mcq",
+   "stem": "Lequel de ces mots est formé par l'ajout d'un préfixe ?",
+   "options": [
+    "chanteur",
+    "gentiment",
+    "impossible",
+    "lavage",
+    "fleuriste"
+   ]
+  },
+  {
+   "id": "FRAN-027",
+   "type": "mcq",
+   "stem": "Dans « lavable », quel est le sens du suffixe « -able » ?",
+   "options": [
+    "qui peut être",
+    "qui n'est pas",
+    "celui qui fait",
+    "petit",
+    "action de"
+   ]
+  },
+  {
+   "id": "FRAN-028",
+   "type": "mcq",
+   "stem": "Quel nom dérivé de « nager » désigne la personne qui fait l'action ?",
+   "options": [
+    "nageoire",
+    "nage",
+    "natation",
+    "nageant",
+    "nageur"
+   ]
+  },
+  {
+   "id": "FRAN-029",
+   "type": "mcq",
+   "stem": "Quel mot est formé par dérivation parasynthétique, c'est-à-dire par l'ajout simultané d'un préfixe et d'un suffixe à un radical ?",
+   "options": [
+    "relire",
+    "porte-monnaie",
+    "chanteur",
+    "embarquer",
+    "heureusement"
+   ]
+  },
+  {
+   "id": "FRAN-030",
+   "type": "tf",
+   "stem": "Dans le mot « jardinier », « -ier » est un préfixe."
+  },
+  {
+   "id": "FRAN-031",
+   "type": "mcq",
+   "stem": "Quelle figure de style trouve-t-on dans « Mukendi est fort comme un lion » ?",
+   "options": [
+    "comparaison",
+    "métaphore",
+    "personnification",
+    "hyperbole",
+    "litote"
+   ]
+  },
+  {
+   "id": "FRAN-032",
+   "type": "mcq",
+   "stem": "Quelle figure de style trouve-t-on dans « Le fleuve Congo est un serpent d'argent qui traverse la forêt » ?",
+   "options": [
+    "comparaison",
+    "antithèse",
+    "métaphore",
+    "litote",
+    "anaphore"
+   ]
+  },
+  {
+   "id": "FRAN-033",
+   "type": "mcq",
+   "stem": "Quelle figure de style trouve-t-on dans « Après le match, nous avons bu un verre ensemble » ?",
+   "options": [
+    "métaphore",
+    "personnification",
+    "comparaison",
+    "métonymie",
+    "hyperbole"
+   ]
+  },
+  {
+   "id": "FRAN-034",
+   "type": "mcq",
+   "stem": "Quelle figure de style trouve-t-on dans « Un silence assourdissant régnait dans la salle d'examen » ?",
+   "options": [
+    "antithèse",
+    "pléonasme",
+    "litote",
+    "chiasme",
+    "oxymore"
+   ]
+  },
+  {
+   "id": "FRAN-035",
+   "type": "tf",
+   "stem": "Dans la phrase « Je t'ai répété cent fois de fermer la porte », il y a une hyperbole."
+  },
+  {
+   "id": "FRAN-036",
+   "type": "mcq",
+   "stem": "Un texte écrit en vers, organisé en strophes et souvent rimé, appartient au genre :",
+   "options": [
+    "roman",
+    "poésie",
+    "théâtre",
+    "essai",
+    "nouvelle"
+   ]
+  },
+  {
+   "id": "FRAN-037",
+   "type": "mcq",
+   "stem": "Quel genre est écrit pour être joué sur une scène et se compose de répliques et de didascalies ?",
+   "options": [
+    "poésie",
+    "théâtre",
+    "conte",
+    "autobiographie",
+    "fable"
+   ]
+  },
+  {
+   "id": "FRAN-038",
+   "type": "mcq",
+   "stem": "Un récit court en prose, centré sur un seul événement, avec peu de personnages et souvent une fin surprenante (la chute), est :",
+   "options": [
+    "une nouvelle",
+    "une épopée",
+    "un roman",
+    "un sonnet",
+    "un essai"
+   ]
+  },
+  {
+   "id": "FRAN-039",
+   "type": "mcq",
+   "stem": "Dans quel genre l'auteur, le narrateur et le personnage principal sont-ils une seule et même personne réelle qui raconte sa propre vie ?",
+   "options": [
+    "biographie",
+    "autobiographie",
+    "roman historique",
+    "épopée",
+    "fable"
+   ]
+  },
+  {
+   "id": "FRAN-040",
+   "type": "tf",
+   "stem": "Une comédie se termine toujours par la mort du héros."
+  }
+ ]
+}

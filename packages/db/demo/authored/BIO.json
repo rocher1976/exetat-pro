@@ -1,0 +1,791 @@
+{
+ "subject": "BIO",
+ "questions": [
+  {
+   "id": "BIO-001",
+   "objective": "BIO.4H.GEN.01",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Chez une plante, l'allèle R (fleurs rouges) domine l'allèle r (fleurs blanches). On croise une lignée pure à fleurs rouges avec une lignée pure à fleurs blanches. Quel est le génotype des plantes de la F1 ?",
+   "options": [
+    "RR",
+    "Rr",
+    "rr",
+    "La moitié RR, la moitié rr",
+    "Un quart RR, trois quarts rr"
+   ],
+   "correct": 1,
+   "explanation": "Chaque parent de lignée pure ne produit qu'un type de gamète : R pour le parent rouge, r pour le parent blanc. Tous les descendants F1 reçoivent R et r : ils sont Rr et ont des fleurs rouges.",
+   "feedback": {
+    "0": "RR supposerait que les deux parents donnent l'allèle R ; or le parent blanc ne fournit que r.",
+    "2": "rr est le génotype du parent blanc ; la F1 reçoit aussi un allèle R du parent rouge.",
+    "3": "Des parents de lignée pure donnent une F1 homogène, pas un mélange de génotypes."
+   }
+  },
+  {
+   "id": "BIO-002",
+   "objective": "BIO.4H.GEN.01",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "On autoféconde les plantes F1 de génotype Rr (dominance complète de R). Quelle répartition phénotypique attend-on en F2 ?",
+   "options": [
+    "1 : 1",
+    "1 : 2 : 1",
+    "9 : 3 : 3 : 1",
+    "3 : 1",
+    "2 : 1"
+   ],
+   "correct": 3,
+   "explanation": "Rr × Rr donne 1/4 RR, 1/2 Rr et 1/4 rr. RR et Rr ont le même phénotype dominant, d'où 3/4 de rouges pour 1/4 de blanches, soit 3 : 1.",
+   "feedback": {
+    "0": "1 : 1 est le résultat d'un croisement-test Rr × rr, pas d'un croisement Rr × Rr.",
+    "1": "1 : 2 : 1 est la répartition des génotypes ; avec dominance complète, RR et Rr ont le même phénotype.",
+    "2": "9 : 3 : 3 : 1 concerne un croisement dihybride (deux gènes), pas monohybride."
+   }
+  },
+  {
+   "id": "BIO-003",
+   "objective": "BIO.4H.GEN.01",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Un cobaye à pelage noir (allèle N dominant sur n, blanc) est croisé avec un cobaye blanc. Ils ont 26 descendants noirs et 24 blancs. Quel est le génotype du cobaye noir ?",
+   "options": [
+    "Nn",
+    "NN",
+    "nn",
+    "On ne peut pas conclure sans faire une F2",
+    "NN ou Nn, les deux sont compatibles"
+   ],
+   "correct": 0,
+   "explanation": "C'est un croisement-test avec un homozygote récessif nn. L'apparition de descendants blancs (nn) prouve que le parent noir a transmis un allèle n : il est Nn. Le résultat proche de 1 : 1 le confirme.",
+   "feedback": {
+    "1": "Un parent NN ne donnerait que des gamètes N : tous les descendants seraient noirs (Nn).",
+    "2": "Un cobaye nn est blanc ; or le parent étudié est noir.",
+    "4": "La présence de descendants blancs exclut NN : un seul génotype est compatible."
+   }
+  },
+  {
+   "id": "BIO-004",
+   "objective": "BIO.4H.GEN.01",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "En F2 d'un croisement Aa × Aa (dominance complète), on choisit au hasard une plante de phénotype dominant. Quelle est la probabilité qu'elle soit hétérozygote ?",
+   "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{2}{3}$"
+   ],
+   "correct": 4,
+   "explanation": "Parmi les phénotypes dominants, on trouve 1 part AA pour 2 parts Aa (sur 3 parts au total). La probabilité d'être Aa est donc $\\frac{2}{3}$.",
+   "feedback": {
+    "1": "$\\frac{1}{2}$ est la proportion de Aa dans toute la F2, pas parmi les seules plantes dominantes.",
+    "2": "$\\frac{1}{3}$ est la probabilité d'être AA parmi les plantes dominantes.",
+    "3": "$\\frac{3}{4}$ est la proportion de phénotypes dominants dans la F2."
+   }
+  },
+  {
+   "id": "BIO-005",
+   "objective": "BIO.4H.GEN.01",
+   "type": "tf",
+   "difficulty": 1,
+   "stem": "Le croisement de deux individus hétérozygotes Aa donne en moyenne un quart de descendants homozygotes récessifs aa.",
+   "answer": true,
+   "explanation": "Chaque parent transmet a avec une probabilité de $\\frac{1}{2}$ ; la probabilité d'obtenir aa est $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$."
+  },
+  {
+   "id": "BIO-006",
+   "objective": "BIO.4H.GEN.02",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Qu'appelle-t-on un allèle dominant ?",
+   "options": [
+    "Un allèle toujours plus fréquent que les autres dans la population",
+    "Un allèle qui ne s'exprime qu'à l'état homozygote",
+    "Un allèle qui s'exprime dans le phénotype même à l'état hétérozygote",
+    "Un allèle toujours avantageux pour l'organisme",
+    "Un allèle transmis uniquement par le père"
+   ],
+   "correct": 2,
+   "explanation": "Un allèle est dominant lorsqu'il impose son effet dans le phénotype dès qu'il est présent en un seul exemplaire, c'est-à-dire chez l'hétérozygote.",
+   "feedback": {
+    "0": "La dominance ne dit rien de la fréquence : un allèle dominant peut être rare.",
+    "1": "C'est la définition d'un allèle récessif.",
+    "3": "Dominant ne veut pas dire avantageux : certaines maladies sont dues à des allèles dominants."
+   }
+  },
+  {
+   "id": "BIO-007",
+   "objective": "BIO.4H.GEN.02",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "L'albinisme est dû à un allèle récessif a. Deux parents à pigmentation normale ont un enfant albinos. Quels sont les génotypes des parents ?",
+   "options": [
+    "AA et AA",
+    "Aa et Aa",
+    "aa et aa",
+    "AA et aa",
+    "AA et Aa"
+   ],
+   "correct": 1,
+   "explanation": "L'enfant albinos est aa : il a reçu un allèle a de chaque parent. Les parents, de phénotype normal, possèdent aussi un allèle A : ils sont tous deux Aa.",
+   "feedback": {
+    "0": "Deux parents AA ne peuvent transmettre que A : l'enfant ne pourrait pas être aa.",
+    "2": "Des parents aa seraient eux-mêmes albinos.",
+    "4": "Un parent AA transmet forcément A : l'enfant serait au moins porteur de A, donc non albinos."
+   }
+  },
+  {
+   "id": "BIO-008",
+   "objective": "BIO.4H.GEN.02",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Un individu qui présente le phénotype récessif pour un caractère est obligatoirement :",
+   "options": [
+    "hétérozygote",
+    "homozygote dominant",
+    "porteur d'un allèle dominant masqué",
+    "de génotype impossible à déterminer",
+    "homozygote récessif"
+   ],
+   "correct": 4,
+   "explanation": "Le phénotype récessif n'apparaît que si aucun allèle dominant n'est présent : l'individu possède deux allèles récessifs, son génotype est donc connu.",
+   "feedback": {
+    "0": "Chez l'hétérozygote, l'allèle dominant s'exprime : le phénotype serait dominant.",
+    "2": "Un allèle dominant ne peut pas être masqué : c'est lui qui masque le récessif.",
+    "3": "C'est au contraire le phénotype dominant qui laisse un doute (homozygote ou hétérozygote)."
+   }
+  },
+  {
+   "id": "BIO-009",
+   "objective": "BIO.4H.GEN.02",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "On croise une lignée pure à fleurs rouges avec une lignée pure à fleurs blanches. Toutes les plantes F1 ont des fleurs roses. Que peut-on en conclure ?",
+   "options": [
+    "L'allèle rouge est complètement dominant",
+    "L'allèle blanc est dominant",
+    "Une mutation est apparue chez toutes les plantes F1",
+    "Il n'y a pas de dominance complète : les deux allèles s'expriment partiellement (dominance incomplète)",
+    "Les parents étaient hétérozygotes"
+   ],
+   "correct": 3,
+   "explanation": "Le phénotype intermédiaire des hétérozygotes montre qu'aucun allèle ne masque l'autre : c'est une dominance incomplète. Une F1 homogène confirme que les parents sont de lignée pure.",
+   "feedback": {
+    "0": "Avec une dominance complète du rouge, la F1 serait rouge et non rose.",
+    "1": "Si le blanc dominait, toute la F1 serait blanche.",
+    "4": "Des parents hétérozygotes ne donneraient pas une F1 homogène ; l'énoncé précise d'ailleurs qu'ils sont de lignée pure."
+   }
+  },
+  {
+   "id": "BIO-010",
+   "objective": "BIO.4H.GEN.02",
+   "type": "tf",
+   "difficulty": 2,
+   "stem": "Chez un hétérozygote, l'allèle récessif est détruit et ne peut plus être transmis à la descendance.",
+   "answer": false,
+   "explanation": "L'allèle récessif est seulement masqué dans le phénotype ; il reste présent et est transmis à la moitié des gamètes. C'est pourquoi il peut réapparaître à la génération suivante."
+  },
+  {
+   "id": "BIO-011",
+   "objective": "BIO.4H.GEN.03",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Un nucléotide d'ADN est formé :",
+   "options": [
+    "d'un groupement phosphate, d'un désoxyribose et d'une base azotée",
+    "d'un groupement phosphate, d'un ribose et d'une base azotée",
+    "d'un acide aminé, d'un sucre et d'un phosphate",
+    "d'un glycérol et de trois acides gras",
+    "d'un désoxyribose et de deux bases azotées"
+   ],
+   "correct": 0,
+   "explanation": "Le nucléotide de l'ADN associe un phosphate, un sucre à cinq carbones appelé désoxyribose, et une base azotée (A, T, G ou C).",
+   "feedback": {
+    "1": "Le ribose est le sucre de l'ARN, pas de l'ADN.",
+    "2": "Les acides aminés sont les unités des protéines.",
+    "3": "Cette composition est celle d'un triglycéride (lipide)."
+   }
+  },
+  {
+   "id": "BIO-012",
+   "objective": "BIO.4H.GEN.03",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Dans la molécule d'ADN, l'adénine s'apparie toujours avec :",
+   "options": [
+    "la guanine",
+    "la cytosine",
+    "l'uracile",
+    "la thymine",
+    "une autre adénine"
+   ],
+   "correct": 3,
+   "explanation": "La complémentarité des bases dans l'ADN est A–T et G–C.",
+   "feedback": {
+    "0": "La guanine s'apparie avec la cytosine.",
+    "2": "L'uracile remplace la thymine dans l'ARN ; il n'existe pas dans l'ADN.",
+    "4": "Deux bases identiques ne s'apparient pas dans la double hélice."
+   }
+  },
+  {
+   "id": "BIO-013",
+   "objective": "BIO.4H.GEN.03",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Un fragment d'ADN double brin contient 30 % d'adénine. Quel est son pourcentage de guanine ?",
+   "options": [
+    "30 %",
+    "70 %",
+    "40 %",
+    "10 %",
+    "20 %"
+   ],
+   "correct": 4,
+   "explanation": "A = T = 30 %, donc A + T = 60 %. Il reste 40 % pour G + C, et comme G = C, on a G = 20 %.",
+   "feedback": {
+    "0": "30 % est le pourcentage de thymine, qui est égal à celui de l'adénine.",
+    "1": "70 % correspond à 100 − 30 : on a oublié de compter la thymine.",
+    "2": "40 % est le total G + C ; il faut le partager entre G et C."
+   }
+  },
+  {
+   "id": "BIO-014",
+   "objective": "BIO.4H.GEN.03",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Un brin d'ADN a la séquence 5'-ATGCCA-3'. Quelle est la séquence du brin complémentaire ?",
+   "options": [
+    "3'-UACGGU-5'",
+    "3'-ATGCCA-5'",
+    "3'-TACGGT-5'",
+    "3'-GCATTG-5'",
+    "3'-CATGGC-5'"
+   ],
+   "correct": 2,
+   "explanation": "On remplace chaque base par sa complémentaire (A→T, T→A, G→C, C→G) ; les brins étant antiparallèles, le brin complémentaire s'écrit de 3' vers 5' en face de l'extrémité 5' : 3'-TACGGT-5'.",
+   "feedback": {
+    "0": "L'uracile n'existe pas dans l'ADN ; cette séquence ressemble à un ARN.",
+    "1": "C'est le même brin recopié sans appliquer la complémentarité.",
+    "3": "Les appariements A–G et T–C n'existent pas : la règle est A–T et G–C."
+   }
+  },
+  {
+   "id": "BIO-015",
+   "objective": "BIO.4H.GEN.03",
+   "type": "tf",
+   "difficulty": 3,
+   "stem": "Les deux brins de la double hélice d'ADN sont antiparallèles et maintenus ensemble par des liaisons hydrogène entre bases complémentaires.",
+   "answer": true,
+   "explanation": "Un brin est orienté 5'→3' et l'autre 3'→5' ; les bases A–T (deux liaisons hydrogène) et G–C (trois liaisons hydrogène) relient les deux brins."
+  },
+  {
+   "id": "BIO-016",
+   "objective": "BIO.4H.GEN.04",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Chez l'Homme (2n = 46), une mitose produit :",
+   "options": [
+    "4 cellules à 23 chromosomes",
+    "2 cellules à 46 chromosomes",
+    "2 cellules à 23 chromosomes",
+    "4 cellules à 46 chromosomes",
+    "1 cellule à 92 chromosomes"
+   ],
+   "correct": 1,
+   "explanation": "La mitose est une division conservatrice : une cellule mère donne deux cellules filles ayant le même nombre de chromosomes qu'elle (2n = 46).",
+   "feedback": {
+    "0": "C'est le résultat de la méiose, qui produit les gamètes.",
+    "2": "La mitose ne réduit pas le nombre de chromosomes.",
+    "4": "92 chromosomes correspondent à une cellule en fin de réplication non divisée, pas au résultat d'une mitose."
+   }
+  },
+  {
+   "id": "BIO-017",
+   "objective": "BIO.4H.GEN.04",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "À quel moment le nombre de chromosomes passe-t-il de 2n à n ?",
+   "options": [
+    "Pendant l'anaphase de la mitose",
+    "Pendant la méiose II",
+    "Pendant la méiose I (division réductionnelle)",
+    "Pendant la réplication de l'ADN en interphase",
+    "Lors de la fécondation"
+   ],
+   "correct": 2,
+   "explanation": "En anaphase I, les chromosomes homologues se séparent : chaque cellule fille reçoit un seul chromosome de chaque paire, soit n chromosomes.",
+   "feedback": {
+    "0": "En mitose, ce sont les chromatides qui se séparent ; le nombre de chromosomes reste 2n.",
+    "1": "La méiose II sépare les chromatides sœurs ; les cellules restent à n chromosomes.",
+    "4": "La fécondation fait l'inverse : elle rétablit 2n à partir de deux gamètes à n."
+   }
+  },
+  {
+   "id": "BIO-018",
+   "objective": "BIO.4H.GEN.04",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Lequel de ces phénomènes est propre à la méiose et n'a pas lieu au cours de la mitose ?",
+   "options": [
+    "L'appariement des chromosomes homologues et le crossing-over",
+    "La réplication de l'ADN avant la division",
+    "La séparation des chromatides sœurs",
+    "La formation d'un fuseau achromatique",
+    "La condensation des chromosomes"
+   ],
+   "correct": 0,
+   "explanation": "Seule la prophase I de méiose réunit les homologues par paires (tétrades), ce qui permet les crossing-over entre chromatides.",
+   "feedback": {
+    "1": "L'ADN est répliqué en interphase avant la mitose comme avant la méiose.",
+    "2": "Les chromatides sœurs se séparent en anaphase de mitose (et en méiose II).",
+    "3": "Le fuseau se forme dans les deux types de division."
+   }
+  },
+  {
+   "id": "BIO-019",
+   "objective": "BIO.4H.GEN.04",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Une espèce a une garniture 2n = 8. Sans tenir compte du crossing-over, combien de combinaisons chromosomiques différentes de gamètes le brassage interchromosomique peut-il produire ?",
+   "options": [
+    "8",
+    "4",
+    "32",
+    "16",
+    "256"
+   ],
+   "correct": 3,
+   "explanation": "Il y a n = 4 paires d'homologues, chacune se répartissant au hasard de 2 façons en anaphase I. Le nombre de combinaisons est $2^4 = 16$.",
+   "feedback": {
+    "0": "8 est le nombre de chromosomes (2n), pas le nombre de combinaisons.",
+    "1": "4 est le nombre de paires ; chaque paire double le nombre de combinaisons.",
+    "4": "256 correspondrait à $2^8$ : on a utilisé 2n au lieu de n."
+   }
+  },
+  {
+   "id": "BIO-020",
+   "objective": "BIO.4H.GEN.04",
+   "type": "tf",
+   "difficulty": 2,
+   "stem": "Les deux cellules filles issues d'une mitose sont génétiquement différentes de la cellule mère.",
+   "answer": false,
+   "explanation": "La mitose conserve l'information génétique : grâce à la réplication préalable de l'ADN, les cellules filles sont génétiquement identiques entre elles et à la cellule mère."
+  },
+  {
+   "id": "BIO-021",
+   "objective": "BIO.3H.PHY.01",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "L'amylase salivaire hydrolyse :",
+   "options": [
+    "les protéines",
+    "les lipides",
+    "la cellulose",
+    "les acides nucléiques",
+    "l'amidon"
+   ],
+   "correct": 4,
+   "explanation": "L'amylase de la salive commence dans la bouche la digestion de l'amidon en le coupant en maltose.",
+   "feedback": {
+    "0": "Les protéines sont hydrolysées par des protéases comme la pepsine ou la trypsine.",
+    "1": "Les lipides sont hydrolysés par les lipases.",
+    "2": "L'Homme ne possède pas d'enzyme capable de digérer la cellulose."
+   }
+  },
+  {
+   "id": "BIO-022",
+   "objective": "BIO.3H.PHY.01",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "La pepsine, enzyme du suc gastrique, agit :",
+   "options": [
+    "dans l'estomac, en milieu acide, sur les protéines",
+    "dans la bouche, en milieu neutre, sur l'amidon",
+    "dans l'intestin grêle, en milieu basique, sur les lipides",
+    "dans le gros intestin, sur la cellulose",
+    "dans le foie, sur le glycogène"
+   ],
+   "correct": 0,
+   "explanation": "La pepsine est produite par l'estomac et n'est active qu'en milieu acide (grâce à l'acide chlorhydrique) ; elle découpe les protéines en polypeptides.",
+   "feedback": {
+    "1": "C'est la description de l'amylase salivaire.",
+    "2": "Les lipides de l'intestin grêle sont digérés par la lipase pancréatique.",
+    "4": "Le foie ne produit pas de suc digestif contenant la pepsine."
+   }
+  },
+  {
+   "id": "BIO-023",
+   "objective": "BIO.3H.PHY.01",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Quel est le rôle de la bile dans la digestion ?",
+   "options": [
+    "C'est une enzyme qui hydrolyse les lipides",
+    "Elle émulsionne les graisses en fines gouttelettes sans être une enzyme",
+    "Elle est produite par le pancréas pour digérer l'amidon",
+    "Elle digère les protéines dans l'estomac",
+    "Elle neutralise l'amylase salivaire"
+   ],
+   "correct": 1,
+   "explanation": "La bile, fabriquée par le foie et stockée dans la vésicule biliaire, contient des sels biliaires qui fragmentent les graisses. Cela augmente la surface d'action de la lipase, mais la bile ne coupe aucune liaison chimique.",
+   "feedback": {
+    "0": "La bile ne contient pas d'enzyme ; c'est la lipase qui hydrolyse les lipides.",
+    "2": "La bile est produite par le foie ; l'amylase pancréatique digère l'amidon.",
+    "3": "La bile est déversée dans le duodénum, pas dans l'estomac."
+   }
+  },
+  {
+   "id": "BIO-024",
+   "objective": "BIO.3H.PHY.01",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "On place de l'empois d'amidon et de la salive dans trois tubes maintenus à 0 °C, 37 °C et 100 °C. Après 15 minutes, on ajoute de l'eau iodée. Dans quel(s) tube(s) la coloration bleu-noir est-elle absente ?",
+   "options": [
+    "Seulement à 0 °C",
+    "Seulement à 100 °C",
+    "À 0 °C et à 37 °C",
+    "Seulement à 37 °C",
+    "Dans les trois tubes"
+   ],
+   "correct": 3,
+   "explanation": "L'absence de coloration bleu-noir indique que l'amidon a été hydrolysé. L'amylase agit efficacement à 37 °C ; elle est très ralentie à 0 °C et détruite (dénaturée) à 100 °C.",
+   "feedback": {
+    "0": "À 0 °C, l'enzyme est presque inactive : l'amidon reste et l'eau iodée bleuit.",
+    "1": "À 100 °C, l'enzyme est dénaturée : l'amidon n'est pas digéré.",
+    "4": "Une enzyme a une température optimale ; elle n'agit pas de la même façon aux trois températures."
+   }
+  },
+  {
+   "id": "BIO-025",
+   "objective": "BIO.3H.PHY.01",
+   "type": "tf",
+   "difficulty": 3,
+   "stem": "La lipase pancréatique hydrolyse les lipides en acides gras et glycérol dans l'intestin grêle.",
+   "answer": true,
+   "explanation": "Le suc pancréatique déversé dans le duodénum contient la lipase, dont l'action est facilitée par l'émulsion des graisses par la bile."
+  },
+  {
+   "id": "BIO-026",
+   "objective": "BIO.3H.PHY.02",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Où se fait l'essentiel de l'absorption des nutriments ?",
+   "options": [
+    "Dans l'estomac",
+    "Dans le gros intestin",
+    "Dans l'œsophage",
+    "Dans l'intestin grêle",
+    "Dans le pancréas"
+   ],
+   "correct": 3,
+   "explanation": "L'intestin grêle, long et très replié, est le lieu où les nutriments issus de la digestion passent dans le sang et la lymphe.",
+   "feedback": {
+    "0": "L'estomac absorbe très peu de nutriments ; il assure surtout le brassage et le début de la digestion des protéines.",
+    "1": "Le gros intestin absorbe surtout de l'eau et des sels minéraux.",
+    "4": "Le pancréas est une glande annexe ; les aliments n'y passent pas."
+   }
+  },
+  {
+   "id": "BIO-027",
+   "objective": "BIO.3H.PHY.02",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Quelles structures augmentent la surface d'absorption de l'intestin grêle ?",
+   "options": [
+    "Les alvéoles",
+    "Les néphrons",
+    "Les villosités et microvillosités intestinales",
+    "Les glandes gastriques",
+    "Les papilles gustatives"
+   ],
+   "correct": 2,
+   "explanation": "Les replis de la paroi portent des villosités, elles-mêmes couvertes de cellules à microvillosités : la surface d'échange devient considérable.",
+   "feedback": {
+    "0": "Les alvéoles sont les structures d'échange des poumons.",
+    "1": "Les néphrons sont les unités fonctionnelles du rein.",
+    "3": "Les glandes gastriques sécrètent le suc gastrique dans l'estomac ; elles n'absorbent pas."
+   }
+  },
+  {
+   "id": "BIO-028",
+   "objective": "BIO.3H.PHY.02",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Après leur absorption, les produits de la digestion des lipides empruntent principalement :",
+   "options": [
+    "les capillaires sanguins puis la veine porte hépatique",
+    "la cavité de l'estomac",
+    "les canaux biliaires",
+    "l'artère pulmonaire",
+    "les vaisseaux chylifères, c'est-à-dire la voie lymphatique"
+   ],
+   "correct": 4,
+   "explanation": "Dans chaque villosité, un vaisseau lymphatique central (chylifère) recueille la plupart des lipides absorbés, qui rejoignent ensuite la circulation sanguine par la lymphe.",
+   "feedback": {
+    "0": "C'est la voie principale du glucose et des acides aminés, pas celle des lipides.",
+    "2": "Les canaux biliaires transportent la bile vers l'intestin, pas les nutriments absorbés.",
+    "3": "L'artère pulmonaire transporte le sang du cœur vers les poumons."
+   }
+  },
+  {
+   "id": "BIO-029",
+   "objective": "BIO.3H.PHY.02",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Le glucose et les acides aminés absorbés dans l'intestin grêle sont d'abord conduits par la veine porte hépatique vers :",
+   "options": [
+    "le foie",
+    "le cœur, directement",
+    "les reins",
+    "la rate",
+    "les poumons"
+   ],
+   "correct": 0,
+   "explanation": "La veine porte hépatique relie l'intestin au foie, qui stocke une partie du glucose sous forme de glycogène avant que le sang ne rejoigne la circulation générale.",
+   "feedback": {
+    "1": "Le sang passe par le foie avant de rejoindre la veine cave puis le cœur.",
+    "2": "Les reins filtrent le sang de la circulation générale ; ils ne reçoivent pas la veine porte.",
+    "4": "Les poumons reçoivent le sang par l'artère pulmonaire, après le passage par le cœur."
+   }
+  },
+  {
+   "id": "BIO-030",
+   "objective": "BIO.3H.PHY.02",
+   "type": "tf",
+   "difficulty": 2,
+   "stem": "Le gros intestin est le principal lieu d'absorption du glucose.",
+   "answer": false,
+   "explanation": "Le glucose est absorbé dans l'intestin grêle. Le gros intestin réabsorbe surtout de l'eau et des sels minéraux."
+  },
+  {
+   "id": "BIO-031",
+   "objective": "BIO.3H.PHY.03",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Le sang pauvre en dioxygène qui revient des organes par les veines caves arrive dans :",
+   "options": [
+    "l'oreillette gauche",
+    "l'oreillette droite",
+    "le ventricule gauche",
+    "l'aorte",
+    "les veines pulmonaires"
+   ],
+   "correct": 1,
+   "explanation": "Les veines caves supérieure et inférieure se jettent dans l'oreillette droite.",
+   "feedback": {
+    "0": "L'oreillette gauche reçoit le sang riche en dioxygène venant des poumons.",
+    "2": "Le ventricule gauche reçoit le sang de l'oreillette gauche et l'envoie dans l'aorte.",
+    "3": "L'aorte part du cœur ; elle n'y ramène pas le sang."
+   }
+  },
+  {
+   "id": "BIO-032",
+   "objective": "BIO.3H.PHY.03",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Quels vaisseaux ramènent au cœur le sang riche en dioxygène venant des poumons ?",
+   "options": [
+    "L'artère pulmonaire",
+    "Les veines caves",
+    "Les veines pulmonaires",
+    "L'aorte",
+    "La veine porte hépatique"
+   ],
+   "correct": 2,
+   "explanation": "Les veines pulmonaires conduisent le sang oxygéné des poumons à l'oreillette gauche.",
+   "feedback": {
+    "0": "L'artère pulmonaire va du ventricule droit vers les poumons avec un sang pauvre en dioxygène.",
+    "1": "Les veines caves ramènent au cœur le sang pauvre en dioxygène venant des organes.",
+    "3": "L'aorte transporte le sang du ventricule gauche vers les organes."
+   }
+  },
+  {
+   "id": "BIO-033",
+   "objective": "BIO.3H.PHY.03",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Pourquoi la paroi du ventricule gauche est-elle plus épaisse que celle du ventricule droit ?",
+   "options": [
+    "Il reçoit plus de sang que le ventricule droit",
+    "Il contient du sang pauvre en dioxygène",
+    "Il envoie le sang vers les poumons",
+    "Il doit propulser le sang dans la grande circulation, vers tout l'organisme",
+    "Il se contracte moins souvent que le ventricule droit"
+   ],
+   "correct": 3,
+   "explanation": "Le ventricule gauche doit créer une pression élevée pour faire circuler le sang dans tout le corps. Le ventricule droit n'envoie le sang que vers les poumons, tout proches.",
+   "feedback": {
+    "0": "Les deux ventricules éjectent le même volume de sang à chaque battement.",
+    "1": "Le ventricule gauche contient du sang riche en dioxygène.",
+    "2": "C'est le ventricule droit qui envoie le sang vers les poumons."
+   }
+  },
+  {
+   "id": "BIO-034",
+   "objective": "BIO.3H.PHY.03",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Quel est le trajet correct d'un globule rouge qui part de l'oreillette droite (OD) et parcourt la petite circulation jusqu'à l'aorte ? (VD : ventricule droit ; OG : oreillette gauche ; VG : ventricule gauche)",
+   "options": [
+    "OD → VD → veines pulmonaires → poumons → artère pulmonaire → OG → VG → aorte",
+    "OD → OG → VD → artère pulmonaire → poumons → veines pulmonaires → VG → aorte",
+    "OD → VD → aorte → poumons → veines pulmonaires → OG → VG → artère pulmonaire",
+    "OD → VD → artère pulmonaire → poumons → veines caves → OG → VG → aorte",
+    "OD → VD → artère pulmonaire → poumons → veines pulmonaires → OG → VG → aorte"
+   ],
+   "correct": 4,
+   "explanation": "Le sang passe de l'OD au VD, qui l'envoie par l'artère pulmonaire aux poumons ; il revient oxygéné par les veines pulmonaires dans l'OG, passe dans le VG puis repart par l'aorte.",
+   "feedback": {
+    "0": "L'artère et les veines pulmonaires sont inversées : les artères partent du cœur.",
+    "1": "Chez l'adulte, le sang ne passe pas directement d'une oreillette à l'autre.",
+    "3": "Les veines caves ramènent le sang des organes vers l'OD, pas des poumons vers l'OG."
+   }
+  },
+  {
+   "id": "BIO-035",
+   "objective": "BIO.3H.PHY.03",
+   "type": "tf",
+   "difficulty": 3,
+   "stem": "Toutes les artères transportent du sang riche en dioxygène.",
+   "answer": false,
+   "explanation": "Une artère est définie par le sens du sang (du cœur vers les organes). L'artère pulmonaire transporte du sang pauvre en dioxygène vers les poumons."
+  },
+  {
+   "id": "BIO-036",
+   "objective": "BIO.3H.PHY.04",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Où ont lieu les échanges gazeux entre l'air et le sang dans les poumons ?",
+   "options": [
+    "Dans la trachée",
+    "Dans les bronches",
+    "Dans les alvéoles pulmonaires",
+    "Dans le larynx",
+    "Dans la plèvre"
+   ],
+   "correct": 2,
+   "explanation": "Les alvéoles, à paroi très mince et entourées de capillaires, offrent une grande surface d'échange entre l'air et le sang.",
+   "feedback": {
+    "0": "La trachée conduit l'air ; sa paroi est trop épaisse pour les échanges.",
+    "1": "Les bronches sont des voies de conduction de l'air.",
+    "4": "La plèvre est une membrane qui enveloppe le poumon."
+   }
+  },
+  {
+   "id": "BIO-037",
+   "objective": "BIO.3H.PHY.04",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Par quel mécanisme le dioxygène et le dioxyde de carbone traversent-ils la paroi alvéolo-capillaire ?",
+   "options": [
+    "Par diffusion, du milieu où le gaz est le plus concentré vers celui où il l'est le moins",
+    "Par transport actif, contre le gradient de concentration",
+    "Par osmose",
+    "Par phagocytose",
+    "Par filtration sous l'effet de la pression sanguine"
+   ],
+   "correct": 0,
+   "explanation": "Les échanges respiratoires sont passifs : chaque gaz diffuse selon son gradient de concentration (de pression partielle).",
+   "feedback": {
+    "1": "Aucune dépense d'énergie n'est nécessaire : le gradient suffit.",
+    "2": "L'osmose concerne le déplacement de l'eau, pas des gaz.",
+    "3": "La phagocytose est l'ingestion de particules par certaines cellules, comme les globules blancs."
+   }
+  },
+  {
+   "id": "BIO-038",
+   "objective": "BIO.3H.PHY.04",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Par rapport à l'air inspiré, l'air expiré est :",
+   "options": [
+    "plus riche en dioxygène et plus pauvre en dioxyde de carbone",
+    "plus pauvre en dioxygène et plus riche en dioxyde de carbone",
+    "de composition identique",
+    "plus pauvre à la fois en dioxygène et en dioxyde de carbone",
+    "totalement dépourvu de dioxygène"
+   ],
+   "correct": 1,
+   "explanation": "Au niveau des alvéoles, le sang prélève une partie du dioxygène de l'air et y rejette du dioxyde de carbone. L'air expiré contient donc moins de dioxygène et plus de dioxyde de carbone.",
+   "feedback": {
+    "0": "C'est l'inverse : le sang prend le dioxygène et rejette le dioxyde de carbone.",
+    "2": "Les échanges alvéolaires modifient la composition de l'air.",
+    "4": "Seule une partie du dioxygène est prélevée ; l'air expiré en contient encore."
+   }
+  },
+  {
+   "id": "BIO-039",
+   "objective": "BIO.3H.PHY.04",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Au niveau d'un muscle en activité, quels échanges gazeux ont lieu entre le sang et les cellules ?",
+   "options": [
+    "Le dioxygène passe des cellules vers le sang et le dioxyde de carbone du sang vers les cellules",
+    "Les deux gaz passent du sang vers les cellules",
+    "Les deux gaz passent des cellules vers le sang",
+    "Aucun échange : les gaz ne sont échangés que dans les poumons",
+    "Le dioxygène passe du sang vers les cellules et le dioxyde de carbone des cellules vers le sang"
+   ],
+   "correct": 4,
+   "explanation": "Les cellules musculaires consomment du dioxygène pour la respiration cellulaire et produisent du dioxyde de carbone. Le dioxygène diffuse donc du sang vers les cellules, et le dioxyde de carbone en sens inverse.",
+   "feedback": {
+    "0": "C'est le sens des échanges inversé : les cellules consomment le dioxygène.",
+    "1": "Le dioxyde de carbone est produit par les cellules ; il en sort.",
+    "3": "Les échanges ont lieu aussi dans tous les tissus : c'est la respiration au niveau des organes."
+   }
+  },
+  {
+   "id": "BIO-040",
+   "objective": "BIO.3H.PHY.04",
+   "type": "tf",
+   "difficulty": 4,
+   "stem": "Dans le sang, le dioxygène est transporté principalement fixé à l'hémoglobine des globules rouges.",
+   "answer": true,
+   "explanation": "Le dioxygène est peu soluble dans le plasma ; l'essentiel est fixé sur l'hémoglobine pour former l'oxyhémoglobine."
+  }
+ ],
+ "resources": [
+  {
+   "objective": "BIO.4H.GEN.01",
+   "title": "Fiche : prévoir un croisement monohybride",
+   "body": "Un croisement monohybride étudie un seul caractère gouverné par un gène à deux allèles. Chaque parent transmet un seul allèle par gamète, au hasard. Pour prévoir la descendance, on écrit les gamètes de chaque parent puis on les combine dans un échiquier de croisement. Exemple : chez une plante, l'allèle T (tige longue) domine t (tige courte). Le croisement Tt × Tt donne les gamètes T et t chez chaque parent. L'échiquier fournit TT, Tt, tT et tt, soit 1/4 TT, 1/2 Tt et 1/4 tt. Comme T est dominant, on obtient 3/4 de tiges longues pour 1/4 de tiges courtes : c'est la proportion 3 : 1. Le croisement-test (individu dominant × homozygote récessif) permet de savoir si un individu de phénotype dominant est homozygote (descendance homogène) ou hétérozygote (proportion 1 : 1)."
+  },
+  {
+   "objective": "BIO.4H.GEN.02",
+   "title": "Fiche : allèle dominant et allèle récessif",
+   "body": "Les allèles sont les différentes versions d'un même gène. Un individu en possède deux pour chaque gène, un venant de chaque parent. Un allèle est dominant lorsqu'il s'exprime dès qu'il est présent en un seul exemplaire ; il se note par une majuscule. Un allèle est récessif lorsqu'il ne s'exprime que s'il est présent en deux exemplaires ; il se note par une minuscule. Exemple : l'albinisme est dû à un allèle récessif a. Une personne AA ou Aa a une pigmentation normale ; seule une personne aa est albinos. Deux parents Aa, d'apparence normale, peuvent donc avoir un enfant albinos avec une probabilité de 1/4. Attention : dominant ne veut dire ni fréquent ni avantageux. Lorsque l'hétérozygote présente un phénotype intermédiaire, on parle de dominance incomplète."
+  },
+  {
+   "objective": "BIO.4H.GEN.03",
+   "title": "Fiche : la structure de l'ADN",
+   "body": "L'ADN (acide désoxyribonucléique) est une longue molécule formée de deux brins enroulés en double hélice. Chaque brin est une chaîne de nucléotides ; un nucléotide comprend un groupement phosphate, un sucre appelé désoxyribose et une base azotée : adénine (A), thymine (T), guanine (G) ou cytosine (C). Les deux brins sont reliés par des liaisons hydrogène entre bases complémentaires : A avec T, G avec C. Ils sont antiparallèles : l'un va de 5' vers 3', l'autre de 3' vers 5'. Conséquence : dans un ADN double brin, %A = %T et %G = %C. Exemple : si un ADN contient 18 % de cytosine, il contient aussi 18 % de guanine ; il reste 100 − 36 = 64 % pour A + T, soit 32 % d'adénine et 32 % de thymine."
+  },
+  {
+   "objective": "BIO.4H.GEN.04",
+   "title": "Fiche : comparer mitose et méiose",
+   "body": "La mitose et la méiose sont deux types de division cellulaire, toutes deux précédées d'une réplication de l'ADN. La mitose comporte une seule division : une cellule diploïde (2n) donne deux cellules filles diploïdes, génétiquement identiques à la cellule mère. Elle assure la croissance et le renouvellement des tissus. La méiose comporte deux divisions successives et produit quatre cellules haploïdes (n), les gamètes. La méiose I est réductionnelle : les chromosomes homologues, appariés en prophase I, se séparent. La méiose II ressemble à une mitose : les chromatides sœurs se séparent. La méiose crée de la diversité par le crossing-over et par la répartition au hasard des homologues. Exemple : chez l'Homme (2n = 46), une mitose donne deux cellules à 46 chromosomes, une méiose quatre gamètes à 23 chromosomes."
+  },
+  {
+   "objective": "BIO.3H.PHY.01",
+   "title": "Fiche : le rôle des enzymes digestives",
+   "body": "Les enzymes digestives sont des protéines qui accélèrent l'hydrolyse des grosses molécules alimentaires en petites molécules absorbables. Chaque enzyme est spécifique d'un substrat et agit dans des conditions précises de température et de pH. Dans la bouche, l'amylase salivaire commence la digestion de l'amidon. Dans l'estomac, la pepsine, active en milieu acide, découpe les protéines. Dans l'intestin grêle, le suc pancréatique apporte l'amylase pancréatique, la trypsine et la lipase, tandis que les enzymes intestinales achèvent la digestion. La bile, produite par le foie, n'est pas une enzyme : elle émulsionne les graisses pour faciliter l'action de la lipase. Exemple : de l'amidon mis avec de la salive à 37 °C ne bleuit plus à l'eau iodée après quelques minutes ; à 100 °C, l'enzyme est dénaturée et l'amidon persiste."
+  },
+  {
+   "objective": "BIO.3H.PHY.02",
+   "title": "Fiche : où sont absorbés les nutriments ?",
+   "body": "L'absorption est le passage des nutriments de la cavité intestinale vers le milieu intérieur. Elle se fait essentiellement dans l'intestin grêle. Sa paroi forme des replis couverts de villosités, elles-mêmes tapissées de cellules portant des microvillosités : la surface d'échange devient très grande. Chaque villosité contient un réseau de capillaires sanguins et un vaisseau lymphatique central, le chylifère. Le glucose, les acides aminés, l'eau et les sels minéraux passent dans le sang et sont conduits par la veine porte hépatique au foie. La plupart des produits de digestion des lipides passent dans les chylifères, donc dans la lymphe, qui rejoint ensuite le sang. Le gros intestin absorbe surtout de l'eau et des sels minéraux. Exemple : après un repas riche en amidon, la glycémie mesurée dans la veine porte augmente avant celle de la circulation générale."
+  },
+  {
+   "objective": "BIO.3H.PHY.03",
+   "title": "Fiche : la circulation sanguine",
+   "body": "Chez l'Homme, la circulation est double et complète. Le cœur comporte quatre cavités : deux oreillettes en haut et deux ventricules en bas ; le cœur droit et le cœur gauche ne communiquent pas. Dans la petite circulation (pulmonaire), le ventricule droit envoie le sang pauvre en dioxygène par l'artère pulmonaire vers les poumons ; le sang oxygéné revient par les veines pulmonaires dans l'oreillette gauche. Dans la grande circulation (générale), le ventricule gauche propulse le sang oxygéné dans l'aorte vers tous les organes ; le sang appauvri revient par les veines caves dans l'oreillette droite. Les artères partent du cœur, les veines y reviennent, quel que soit le sang transporté. Exemple : l'artère pulmonaire est une artère, mais elle transporte du sang pauvre en dioxygène."
+  },
+  {
+   "objective": "BIO.3H.PHY.04",
+   "title": "Fiche : les échanges respiratoires",
+   "body": "Les échanges respiratoires se font par diffusion, sans dépense d'énergie : chaque gaz passe du milieu où il est le plus concentré vers celui où il l'est le moins. Dans les poumons, les alvéoles ont une paroi très mince, une grande surface et sont entourées de capillaires. L'air alvéolaire est plus riche en dioxygène que le sang qui arrive : le dioxygène passe dans le sang, où il se fixe surtout sur l'hémoglobine des globules rouges. Le dioxyde de carbone, plus concentré dans le sang, passe dans l'air alvéolaire et est rejeté à l'expiration. Dans les tissus, c'est l'inverse : les cellules consomment le dioxygène et produisent du dioxyde de carbone. Exemple : l'air inspiré contient environ 21 % de dioxygène, l'air expiré environ 16 % ; le dioxyde de carbone passe d'environ 0,04 % à environ 4 %."
+  }
+ ]
+}
