@@ -1,0 +1,287 @@
+{
+ "note": "[DÉMO] Answer keys for the simulated papers (option numbers 1–5).",
+ "papers": [
+  {
+   "paper": "chimie-2025-s1",
+   "subject": "CHIM",
+   "image": "chimie-2025-s1.jpg",
+   "items": [
+    {
+     "n": 1,
+     "key": 2,
+     "objective": "CHIM.3H.STO.02"
+    },
+    {
+     "n": 2,
+     "key": 4,
+     "objective": "CHIM.4H.ACI.02"
+    },
+    {
+     "n": 3,
+     "key": 3,
+     "objective": "CHIM.3H.STO.03"
+    },
+    {
+     "n": 4,
+     "key": 3,
+     "objective": "CHIM.4H.ACI.04"
+    },
+    {
+     "n": 5,
+     "key": 3,
+     "objective": "CHIM.3H.STO.02"
+    },
+    {
+     "n": 6,
+     "key": 4,
+     "objective": "CHIM.4H.ACI.02"
+    },
+    {
+     "n": 7,
+     "key": 3,
+     "objective": "CHIM.3H.STO.03"
+    },
+    {
+     "n": 8,
+     "key": 3,
+     "objective": "CHIM.4H.ACI.04"
+    }
+   ]
+  },
+  {
+   "paper": "physique-2025-s1",
+   "subject": "PHYS",
+   "image": "physique-2025-s1.jpg",
+   "items": [
+    {
+     "n": 1,
+     "key": 4,
+     "objective": "PHYS.4H.MEC.04"
+    },
+    {
+     "n": 2,
+     "key": 4,
+     "objective": "PHYS.3H.ELE.04"
+    },
+    {
+     "n": 3,
+     "key": 3,
+     "objective": "PHYS.4H.MEC.03"
+    },
+    {
+     "n": 4,
+     "key": 5,
+     "objective": "PHYS.4H.MEC.01"
+    },
+    {
+     "n": 5,
+     "key": 2,
+     "objective": "PHYS.3H.ELE.02"
+    },
+    {
+     "n": 6,
+     "key": 4,
+     "objective": "PHYS.4H.MEC.04"
+    },
+    {
+     "n": 7,
+     "key": 1,
+     "objective": "PHYS.3H.ELE.04"
+    },
+    {
+     "n": 8,
+     "key": 1,
+     "objective": "PHYS.4H.MEC.03"
+    }
+   ]
+  },
+  {
+   "paper": "mathematiques-2025-s1",
+   "subject": "MATH",
+   "image": "mathematiques-2025-s1.jpg",
+   "items": [
+    {
+     "n": 1,
+     "key": 5,
+     "objective": "MATH.4H.ANA.03"
+    },
+    {
+     "n": 2,
+     "key": 2,
+     "objective": "MATH.3H.GEO.03"
+    },
+    {
+     "n": 3,
+     "key": 5,
+     "objective": "MATH.4H.ANA.01"
+    },
+    {
+     "n": 4,
+     "key": 2,
+     "objective": "MATH.4H.ANA.03"
+    },
+    {
+     "n": 5,
+     "key": 3,
+     "objective": "MATH.3H.GEO.03"
+    },
+    {
+     "n": 6,
+     "key": 5,
+     "objective": "MATH.4H.ANA.01"
+    },
+    {
+     "n": 7,
+     "key": 5,
+     "objective": "MATH.4H.ANA.03"
+    },
+    {
+     "n": 8,
+     "key": 4,
+     "objective": "MATH.3H.GEO.03"
+    }
+   ]
+  },
+  {
+   "paper": "biologie-2025-s1",
+   "subject": "BIO",
+   "image": "biologie-2025-s1.jpg",
+   "items": [
+    {
+     "n": 1,
+     "key": 4,
+     "objective": "BIO.3H.PHY.01"
+    },
+    {
+     "n": 2,
+     "key": 4,
+     "objective": "BIO.3H.PHY.03"
+    },
+    {
+     "n": 3,
+     "key": 1,
+     "objective": "BIO.3H.PHY.02"
+    },
+    {
+     "n": 4,
+     "key": 5,
+     "objective": "BIO.4H.GEN.02"
+    },
+    {
+     "n": 5,
+     "key": 4,
+     "objective": "BIO.4H.GEN.01"
+    },
+    {
+     "n": 6,
+     "key": 1,
+     "objective": "BIO.4H.GEN.03"
+    },
+    {
+     "n": 7,
+     "key": 1,
+     "objective": "BIO.4H.GEN.04"
+    },
+    {
+     "n": 8,
+     "key": 5,
+     "objective": "BIO.3H.PHY.04"
+    }
+   ]
+  },
+  {
+   "paper": "francais-2025-s1",
+   "subject": "FRAN",
+   "image": "francais-2025-s1.jpg",
+   "items": [
+    {
+     "n": 1,
+     "key": 5,
+     "objective": "FRAN.4H.LEX.01"
+    },
+    {
+     "n": 2,
+     "key": 4,
+     "objective": "FRAN.4H.LEX.03"
+    },
+    {
+     "n": 3,
+     "key": 4,
+     "objective": "FRAN.4H.LEX.02"
+    },
+    {
+     "n": 4,
+     "key": 5,
+     "objective": "FRAN.4H.GRA.02"
+    },
+    {
+     "n": 5,
+     "key": 4,
+     "objective": "FRAN.4H.GRA.01"
+    },
+    {
+     "n": 6,
+     "key": 4,
+     "objective": "FRAN.4H.GRA.03"
+    },
+    {
+     "n": 7,
+     "key": 5,
+     "objective": "FRAN.4H.GRA.04"
+    },
+    {
+     "n": 8,
+     "key": 2,
+     "objective": "FRAN.4H.LEX.04"
+    }
+   ]
+  },
+  {
+   "paper": "histoire-2025-s1",
+   "subject": "HIST",
+   "image": "histoire-2025-s1.jpg",
+   "items": [
+    {
+     "n": 1,
+     "key": 5,
+     "objective": "HIST.4H.MON.01"
+    },
+    {
+     "n": 2,
+     "key": 2,
+     "objective": "HIST.4H.MON.03"
+    },
+    {
+     "n": 3,
+     "key": 4,
+     "objective": "HIST.4H.MON.02"
+    },
+    {
+     "n": 4,
+     "key": 2,
+     "objective": "HIST.4H.RDC.02"
+    },
+    {
+     "n": 5,
+     "key": 2,
+     "objective": "HIST.4H.RDC.01"
+    },
+    {
+     "n": 6,
+     "key": 4,
+     "objective": "HIST.4H.RDC.03"
+    },
+    {
+     "n": 7,
+     "key": 5,
+     "objective": "HIST.4H.RDC.04"
+    },
+    {
+     "n": 8,
+     "key": 2,
+     "objective": "HIST.4H.MON.04"
+    }
+   ]
+  }
+ ]
+}

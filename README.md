@@ -22,6 +22,10 @@ Sign in at http://localhost:5173:
 | Student | class code **DEMO42**, username **amani** (or benedicte, christian), PIN **123456** |
 | Staff | `admin@` / `auteur@` / `relecteur@` / `direction@` / `prof@exetat.dev`, password `exetat-dev-2026` |
 
+## Demo with generated data
+
+`pnpm db:demo` rebuilds the database with a complete fictional demo: 6 subjects, 360 questions, 3 schools, ~300 simulated students and one simulated term. See [docs/demo.md](docs/demo.md) for accounts and a walkthrough.
+
 ## Tests
 
 ```bash
