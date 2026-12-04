@@ -1,0 +1,809 @@
+{
+ "subject": "FRAN",
+ "questions": [
+  {
+   "id": "FRAN-001",
+   "objective": "FRAN.4H.GRA.01",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Complétez avec le verbe « faire » au subjonctif présent : « Il faut que tu ___ tes devoirs avant le dîner. »",
+   "options": [
+    "fais",
+    "fasses",
+    "ferais",
+    "feras",
+    "faisais"
+   ],
+   "correct": 1,
+   "explanation": "La locution « il faut que » impose le subjonctif. Le subjonctif présent de « faire » à la 2e personne du singulier est « que tu fasses ».",
+   "feedback": {
+    "0": "« fais » est l'indicatif présent ; « il faut que » exige le subjonctif.",
+    "2": "« ferais » est le conditionnel présent, qui ne convient pas après « il faut que ».",
+    "3": "« feras » est le futur simple de l'indicatif.",
+    "4": "« faisais » est l'imparfait de l'indicatif."
+   }
+  },
+  {
+   "id": "FRAN-002",
+   "objective": "FRAN.4H.GRA.01",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Complétez avec le verbe « pouvoir » : « Bien qu'elle ___ venir, Nzuzi reste à la maison. »",
+   "options": [
+    "peut",
+    "pourra",
+    "pouvait",
+    "puisse",
+    "put"
+   ],
+   "correct": 3,
+   "explanation": "La conjonction « bien que » est toujours suivie du subjonctif. Le subjonctif présent de « pouvoir » est « qu'elle puisse ».",
+   "feedback": {
+    "0": "« peut » est l'indicatif présent ; « bien que » demande le subjonctif.",
+    "1": "« pourra » est le futur de l'indicatif.",
+    "2": "« pouvait » est l'imparfait de l'indicatif, erreur fréquente après « bien que ».",
+    "4": "« put » est le passé simple de l'indicatif."
+   }
+  },
+  {
+   "id": "FRAN-003",
+   "objective": "FRAN.4H.GRA.01",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Complétez avec le verbe « croire » au subjonctif présent : « Il faut que nous ___ en nos capacités. »",
+   "options": [
+    "croyions",
+    "croyons",
+    "croirions",
+    "crussions",
+    "croions"
+   ],
+   "correct": 0,
+   "explanation": "Au subjonctif présent, « croire » fait « que nous croyions », avec un y suivi de la terminaison -ions. On l'entend peu, mais il faut l'écrire.",
+   "feedback": {
+    "1": "« croyons » est l'indicatif présent ; il manque le i de la terminaison -ions.",
+    "2": "« croirions » est le conditionnel présent.",
+    "3": "« crussions » est le subjonctif imparfait ; après un verbe au présent, on emploie le subjonctif présent.",
+    "4": "« croions » n'existe pas : le radical de « croire » devant une voyelle prononcée est « croy- »."
+   }
+  },
+  {
+   "id": "FRAN-004",
+   "objective": "FRAN.4H.GRA.01",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Dans quelle phrase le verbe est-il correctement conjugué au subjonctif présent ?",
+   "options": [
+    "Il faut que vous soyiez à l'heure.",
+    "Il faut que nous ayions du courage.",
+    "Bien qu'il voit le danger, il avance.",
+    "Il faut que tu sais ta leçon.",
+    "Je veux qu'ils aillent au marché de Gambela."
+   ],
+   "correct": 4,
+   "explanation": "« Qu'ils aillent » est la forme correcte du subjonctif présent de « aller ». Les autres phrases contiennent des formes fautives.",
+   "feedback": {
+    "0": "Il faut écrire « que vous soyez », sans i.",
+    "1": "Il faut écrire « que nous ayons », sans i.",
+    "2": "Après « bien que », il faut le subjonctif : « bien qu'il voie ».",
+    "3": "Le subjonctif de « savoir » est « que tu saches »."
+   }
+  },
+  {
+   "id": "FRAN-005",
+   "objective": "FRAN.4H.GRA.01",
+   "type": "tf",
+   "difficulty": 1,
+   "stem": "Après la locution « il faut que », on emploie le subjonctif.",
+   "answer": true,
+   "explanation": "« Il faut que » exprime une nécessité et entraîne toujours le subjonctif : « Il faut que tu viennes. »"
+  },
+  {
+   "id": "FRAN-006",
+   "objective": "FRAN.4H.GRA.02",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Complétez avec le participe passé de « acheter » : « Les mangues que Maman a ___ au marché sont mûres. »",
+   "options": [
+    "acheté",
+    "achetés",
+    "achetées",
+    "achetée",
+    "acheter"
+   ],
+   "correct": 2,
+   "explanation": "Avec l'auxiliaire « avoir », le participe passé s'accorde avec le COD placé avant le verbe. Ici, le COD est « que », qui reprend « les mangues » (féminin pluriel) : « achetées ».",
+   "feedback": {
+    "0": "Le COD « que » (les mangues) est placé avant le verbe : il faut accorder.",
+    "1": "« mangues » est féminin : il faut la marque du féminin.",
+    "3": "« mangues » est au pluriel : il faut ajouter un s.",
+    "4": "Après l'auxiliaire « avoir », on emploie le participe passé, pas l'infinitif."
+   }
+  },
+  {
+   "id": "FRAN-007",
+   "objective": "FRAN.4H.GRA.02",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Complétez avec le participe passé de « arriver » : « Mes cousines sont ___ à Matadi hier soir. »",
+   "options": [
+    "arrivées",
+    "arrivé",
+    "arrivés",
+    "arrivée",
+    "arriver"
+   ],
+   "correct": 0,
+   "explanation": "Avec l'auxiliaire « être », le participe passé s'accorde en genre et en nombre avec le sujet. « Mes cousines » est féminin pluriel : « arrivées ».",
+   "feedback": {
+    "1": "Avec « être », le participe s'accorde avec le sujet : il ne reste pas invariable.",
+    "2": "Le sujet « cousines » est féminin : il faut -ées.",
+    "3": "Le sujet est au pluriel : il faut ajouter un s.",
+    "4": "Après l'auxiliaire, on emploie le participe passé, pas l'infinitif."
+   }
+  },
+  {
+   "id": "FRAN-008",
+   "objective": "FRAN.4H.GRA.02",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Complétez avec le participe passé de « laver » : « Elles se sont ___ les mains avant le repas. »",
+   "options": [
+    "lavées",
+    "lavés",
+    "lavée",
+    "laver",
+    "lavé"
+   ],
+   "correct": 4,
+   "explanation": "Dans ce verbe pronominal, le pronom « se » est complément d'objet indirect (elles ont lavé les mains à elles). Le COD « les mains » est placé après le verbe : le participe reste invariable.",
+   "feedback": {
+    "0": "On n'accorde pas avec le sujet : le COD « les mains » est placé après le verbe.",
+    "1": "Il n'y a aucune raison d'employer un masculin pluriel ici.",
+    "2": "Le participe ne s'accorde ni avec le sujet ni avec « se », qui est ici complément indirect.",
+    "3": "Après l'auxiliaire « être », on emploie le participe passé, pas l'infinitif."
+   }
+  },
+  {
+   "id": "FRAN-009",
+   "objective": "FRAN.4H.GRA.02",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Complétez : « Les chansons que j'ai ___ chanter à la chorale de Kisangani étaient belles. »",
+   "options": [
+    "entendues",
+    "entendu",
+    "entendue",
+    "entendus",
+    "entendre"
+   ],
+   "correct": 1,
+   "explanation": "Un participe passé suivi d'un infinitif s'accorde avec le COD placé avant seulement si ce COD fait l'action de l'infinitif. Les chansons ne chantent pas, elles sont chantées : « entendu » reste invariable.",
+   "feedback": {
+    "0": "Les chansons ne font pas l'action de chanter : on n'accorde pas.",
+    "2": "Le participe reste invariable ; de plus « chansons » est au pluriel.",
+    "3": "« chansons » est féminin, et de toute façon on n'accorde pas ici.",
+    "4": "Après l'auxiliaire « avoir », il faut le participe passé."
+   }
+  },
+  {
+   "id": "FRAN-010",
+   "objective": "FRAN.4H.GRA.02",
+   "type": "tf",
+   "difficulty": 2,
+   "stem": "Le participe passé employé avec l'auxiliaire « avoir » s'accorde toujours avec le sujet.",
+   "answer": false,
+   "explanation": "Avec « avoir », le participe ne s'accorde jamais avec le sujet. Il s'accorde avec le COD seulement si celui-ci est placé avant le verbe : « Les lettres que j'ai écrites. »"
+  },
+  {
+   "id": "FRAN-011",
+   "objective": "FRAN.4H.GRA.03",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Dans la phrase « Je pense que Mbuyi réussira l'examen », quelle est la nature de la proposition « que Mbuyi réussira l'examen » ?",
+   "options": [
+    "subordonnée relative",
+    "subordonnée circonstancielle de temps",
+    "subordonnée interrogative indirecte",
+    "subordonnée complétive (conjonctive)",
+    "subordonnée infinitive"
+   ],
+   "correct": 3,
+   "explanation": "Introduite par la conjonction « que », cette proposition est COD du verbe « pense » : c'est une complétive.",
+   "feedback": {
+    "0": "« que » n'a pas d'antécédent ici : ce n'est pas un pronom relatif.",
+    "1": "La proposition n'indique pas un moment ; elle complète le verbe « penser ».",
+    "2": "Il n'y a pas de question rapportée.",
+    "4": "Le verbe de la subordonnée est conjugué, pas à l'infinitif."
+   }
+  },
+  {
+   "id": "FRAN-012",
+   "objective": "FRAN.4H.GRA.03",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Dans « Le livre que tu m'as prêté est passionnant », quelle est la nature de « que tu m'as prêté » ?",
+   "options": [
+    "subordonnée complétive",
+    "subordonnée circonstancielle de cause",
+    "subordonnée relative",
+    "subordonnée interrogative indirecte",
+    "subordonnée participiale"
+   ],
+   "correct": 2,
+   "explanation": "« que » est ici un pronom relatif qui reprend l'antécédent « le livre ». La proposition complète ce nom : c'est une relative.",
+   "feedback": {
+    "0": "Une complétive complète un verbe ; ici, la proposition complète le nom « livre ».",
+    "1": "Aucune cause n'est exprimée.",
+    "4": "Une participiale a pour verbe un participe et son propre sujet ; ici, le verbe est conjugué."
+   }
+  },
+  {
+   "id": "FRAN-013",
+   "objective": "FRAN.4H.GRA.03",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "« Puisque la pluie tombe sur Kinshasa, le match est reporté. » Que exprime la subordonnée ?",
+   "options": [
+    "le but",
+    "la conséquence",
+    "la concession",
+    "le temps",
+    "la cause"
+   ],
+   "correct": 4,
+   "explanation": "La conjonction « puisque » introduit une circonstancielle de cause : la pluie explique le report du match.",
+   "feedback": {
+    "0": "Le but s'exprime avec « pour que », « afin que ».",
+    "1": "La conséquence serait le report du match, qui se trouve dans la principale.",
+    "2": "La concession s'exprime avec « bien que », « quoique ».",
+    "3": "« puisque » ne situe pas l'action dans le temps."
+   }
+  },
+  {
+   "id": "FRAN-014",
+   "objective": "FRAN.4H.GRA.03",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Dans « Je me demande si le fleuve a débordé », quelle est la nature de « si le fleuve a débordé » ?",
+   "options": [
+    "subordonnée interrogative indirecte",
+    "subordonnée circonstancielle de condition",
+    "subordonnée relative",
+    "subordonnée complétive introduite par « que »",
+    "subordonnée circonstancielle de temps"
+   ],
+   "correct": 0,
+   "explanation": "Après un verbe comme « se demander », « si » introduit une question rapportée : c'est une interrogative indirecte.",
+   "feedback": {
+    "1": "Le « si » de condition introduit une hypothèse (« Si tu viens, ... ») ; ici il introduit une question.",
+    "2": "« si » n'est pas un pronom relatif et il n'y a pas d'antécédent.",
+    "3": "La subordonnée n'est pas introduite par « que »."
+   }
+  },
+  {
+   "id": "FRAN-015",
+   "objective": "FRAN.4H.GRA.03",
+   "type": "tf",
+   "difficulty": 3,
+   "stem": "Dans « Bien qu'il soit fatigué, Kabasele continue de travailler », la subordonnée exprime la concession.",
+   "answer": true,
+   "explanation": "« Bien que » introduit une circonstancielle de concession : le fait attendu (s'arrêter de travailler) ne se produit pas."
+  },
+  {
+   "id": "FRAN-016",
+   "objective": "FRAN.4H.GRA.04",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Mettez au discours indirect : Papa dit : « Je pars demain. »",
+   "options": [
+    "Papa dit que je pars demain.",
+    "Papa dit s'il part demain.",
+    "Papa dit qu'il part demain.",
+    "Papa dit qu'il partait la veille.",
+    "Papa dit : qu'il part demain."
+   ],
+   "correct": 2,
+   "explanation": "Avec un verbe introducteur au présent, le temps et l'indicateur « demain » ne changent pas. Seul le pronom « je » devient « il ».",
+   "feedback": {
+    "0": "Le pronom « je » doit devenir « il » : c'est Papa qui part.",
+    "1": "« si » sert à rapporter une question ; ici, c'est une affirmation.",
+    "3": "Le verbe introducteur est au présent : ni le temps ni « demain » ne changent.",
+    "4": "Au discours indirect, on supprime les deux-points et les guillemets."
+   }
+  },
+  {
+   "id": "FRAN-017",
+   "objective": "FRAN.4H.GRA.04",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Mado a dit : « Je suis malade aujourd'hui. » Le récit est fait plusieurs jours plus tard. Quelle transformation respecte la concordance des temps ?",
+   "options": [
+    "Mado a dit qu'elle sera malade la veille.",
+    "Mado a dit que j'étais malade ce jour-là.",
+    "Mado a dit si elle était malade ce jour-là.",
+    "Mado a dit qu'elle était malade ce jour-là.",
+    "Mado a dit qu'elle serait malade le lendemain."
+   ],
+   "correct": 3,
+   "explanation": "Avec un verbe introducteur au passé, le présent devient imparfait et « aujourd'hui » devient « ce jour-là ». Le pronom « je » devient « elle ».",
+   "feedback": {
+    "0": "Le présent devient imparfait, pas futur, et « aujourd'hui » ne devient pas « la veille ».",
+    "1": "Le pronom « je » doit devenir « elle ».",
+    "2": "« si » sert à rapporter une question.",
+    "4": "Le conditionnel remplacerait un futur, et « le lendemain » remplacerait « demain »."
+   }
+  },
+  {
+   "id": "FRAN-018",
+   "objective": "FRAN.4H.GRA.04",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Mettez au discours indirect : Le professeur demande aux élèves : « Avez-vous terminé l'exercice ? »",
+   "options": [
+    "Le professeur demande aux élèves qu'ils ont terminé l'exercice.",
+    "Le professeur demande aux élèves avez-vous terminé l'exercice.",
+    "Le professeur demande aux élèves est-ce qu'ils ont terminé l'exercice.",
+    "Le professeur demande aux élèves s'ils avaient terminé l'exercice.",
+    "Le professeur demande aux élèves s'ils ont terminé l'exercice."
+   ],
+   "correct": 4,
+   "explanation": "Une question totale (réponse oui/non) se rapporte avec « si ». Le verbe introducteur étant au présent, le passé composé est conservé.",
+   "feedback": {
+    "0": "« que » ne convient pas pour rapporter une question totale.",
+    "1": "L'inversion du sujet et le point d'interrogation disparaissent au discours indirect.",
+    "2": "« est-ce que » n'est pas employé au discours indirect.",
+    "3": "Le verbe introducteur est au présent : le temps ne change pas."
+   }
+  },
+  {
+   "id": "FRAN-019",
+   "objective": "FRAN.4H.GRA.04",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Mettez au discours indirect : La mère a ordonné à son fils : « Range ta chambre ! »",
+   "options": [
+    "La mère a ordonné à son fils de ranger sa chambre.",
+    "La mère a ordonné à son fils qu'il range ta chambre.",
+    "La mère a ordonné à son fils de ranger ta chambre.",
+    "La mère a ordonné à son fils qu'il rangeait sa chambre.",
+    "La mère a ordonné à son fils s'il rangeait sa chambre."
+   ],
+   "correct": 0,
+   "explanation": "L'impératif se rapporte le plus souvent avec « de » + infinitif. Le déterminant « ta » devient « sa », car on parle maintenant du fils à la 3e personne.",
+   "feedback": {
+    "1": "Le possessif « ta » doit devenir « sa ».",
+    "2": "Le possessif « ta » doit devenir « sa ».",
+    "3": "Un ordre ne se rapporte pas avec l'indicatif imparfait.",
+    "4": "« si » sert à rapporter une question, pas un ordre."
+   }
+  },
+  {
+   "id": "FRAN-020",
+   "objective": "FRAN.4H.GRA.04",
+   "type": "tf",
+   "difficulty": 3,
+   "stem": "Quand on passe au discours indirect avec un verbe introducteur au passé, « hier » devient généralement « la veille ».",
+   "answer": true,
+   "explanation": "Les repères liés au moment de la parole changent : « hier » devient « la veille », « demain » devient « le lendemain », « aujourd'hui » devient « ce jour-là »."
+  },
+  {
+   "id": "FRAN-021",
+   "objective": "FRAN.4H.LEX.01",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Quel est le synonyme de « rapide » ?",
+   "options": [
+    "lent",
+    "prompt",
+    "lourd",
+    "calme",
+    "tardif"
+   ],
+   "correct": 1,
+   "explanation": "« Prompt » signifie « qui agit vite » : c'est un synonyme de « rapide ».",
+   "feedback": {
+    "0": "« lent » est le contraire de « rapide ».",
+    "2": "« lourd » évoque le poids, pas la vitesse.",
+    "4": "« tardif » signifie « qui vient tard »."
+   }
+  },
+  {
+   "id": "FRAN-022",
+   "objective": "FRAN.4H.LEX.01",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Quel est l'antonyme de « généreux » ?",
+   "options": [
+    "prodigue",
+    "aimable",
+    "riche",
+    "avare",
+    "dépensier"
+   ],
+   "correct": 3,
+   "explanation": "L'avare garde tout pour lui, alors que le généreux donne volontiers : « avare » est l'antonyme de « généreux ».",
+   "feedback": {
+    "0": "« prodigue » désigne quelqu'un qui donne ou dépense sans compter : c'est proche de « généreux ».",
+    "2": "« riche » parle de fortune, pas de la façon de partager.",
+    "4": "« dépensier » va dans le même sens que « prodigue »."
+   }
+  },
+  {
+   "id": "FRAN-023",
+   "objective": "FRAN.4H.LEX.01",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Quel est l'antonyme de « éphémère » ?",
+   "options": [
+    "passager",
+    "fugace",
+    "durable",
+    "bref",
+    "momentané"
+   ],
+   "correct": 2,
+   "explanation": "« Éphémère » signifie « qui dure peu ». Son contraire est « durable ».",
+   "feedback": {
+    "0": "« passager » est un synonyme d'« éphémère ».",
+    "1": "« fugace » signifie aussi « qui dure peu ».",
+    "3": "« bref » va dans le même sens qu'« éphémère ».",
+    "4": "« momentané » est également un synonyme."
+   }
+  },
+  {
+   "id": "FRAN-024",
+   "objective": "FRAN.4H.LEX.01",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Quel est le synonyme de « perspicace » ?",
+   "options": [
+    "naïf",
+    "bavard",
+    "têtu",
+    "distrait",
+    "clairvoyant"
+   ],
+   "correct": 4,
+   "explanation": "Une personne perspicace comprend vite ce qui est caché ou difficile : elle est clairvoyante.",
+   "feedback": {
+    "0": "« naïf » se rapproche plutôt du contraire de « perspicace ».",
+    "1": "« bavard » concerne le fait de trop parler.",
+    "3": "« distrait » désigne quelqu'un d'inattentif, presque le contraire."
+   }
+  },
+  {
+   "id": "FRAN-025",
+   "objective": "FRAN.4H.LEX.01",
+   "type": "tf",
+   "difficulty": 2,
+   "stem": "Les verbes « commencer » et « débuter » sont des antonymes.",
+   "answer": false,
+   "explanation": "« Commencer » et « débuter » ont un sens très proche : ce sont des synonymes. Un antonyme de « commencer » serait « terminer » ou « finir »."
+  },
+  {
+   "id": "FRAN-026",
+   "objective": "FRAN.4H.LEX.02",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Lequel de ces mots est formé par l'ajout d'un préfixe ?",
+   "options": [
+    "chanteur",
+    "gentiment",
+    "impossible",
+    "lavage",
+    "fleuriste"
+   ],
+   "correct": 2,
+   "explanation": "« Impossible » est formé du préfixe « im- » (sens de négation) et de l'adjectif « possible ».",
+   "feedback": {
+    "0": "« chanteur » est formé avec le suffixe « -eur ».",
+    "1": "« gentiment » est formé avec le suffixe « -ment ».",
+    "3": "« lavage » est formé avec le suffixe « -age ».",
+    "4": "« fleuriste » est formé avec le suffixe « -iste »."
+   }
+  },
+  {
+   "id": "FRAN-027",
+   "objective": "FRAN.4H.LEX.02",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Dans « lavable », quel est le sens du suffixe « -able » ?",
+   "options": [
+    "qui peut être",
+    "qui n'est pas",
+    "celui qui fait",
+    "petit",
+    "action de"
+   ],
+   "correct": 0,
+   "explanation": "Le suffixe « -able » exprime la possibilité : « lavable » signifie « qui peut être lavé ».",
+   "feedback": {
+    "1": "La négation s'exprime par un préfixe comme « in- » (« immangeable »).",
+    "2": "L'agent s'exprime par « -eur » (« laveur »).",
+    "4": "L'action s'exprime par « -age » (« lavage »)."
+   }
+  },
+  {
+   "id": "FRAN-028",
+   "objective": "FRAN.4H.LEX.02",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Quel nom dérivé de « nager » désigne la personne qui fait l'action ?",
+   "options": [
+    "nageoire",
+    "nage",
+    "natation",
+    "nageant",
+    "nageur"
+   ],
+   "correct": 4,
+   "explanation": "Le suffixe « -eur » forme des noms d'agent : « nageur » désigne la personne qui nage.",
+   "feedback": {
+    "0": "« nageoire » désigne l'organe qui sert à nager chez le poisson.",
+    "1": "« nage » désigne l'action de nager.",
+    "2": "« natation » désigne le sport, pas la personne.",
+    "3": "« nageant » est le participe présent du verbe, pas un nom."
+   }
+  },
+  {
+   "id": "FRAN-029",
+   "objective": "FRAN.4H.LEX.02",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Quel mot est formé par dérivation parasynthétique, c'est-à-dire par l'ajout simultané d'un préfixe et d'un suffixe à un radical ?",
+   "options": [
+    "relire",
+    "porte-monnaie",
+    "chanteur",
+    "embarquer",
+    "heureusement"
+   ],
+   "correct": 3,
+   "explanation": "« Embarquer » est formé de « em- » + « barque » + « -er ». Ni « embarque » comme nom ni « barquer » n'existent : préfixe et suffixe ont été ajoutés en même temps.",
+   "feedback": {
+    "0": "« relire » ne comporte qu'un préfixe ajouté au verbe « lire ».",
+    "1": "« porte-monnaie » est un mot composé, pas un dérivé.",
+    "2": "« chanteur » ne comporte qu'un suffixe.",
+    "4": "« heureusement » est formé par simple suffixation (heureuse + -ment) : il n'y a pas de préfixe."
+   }
+  },
+  {
+   "id": "FRAN-030",
+   "objective": "FRAN.4H.LEX.02",
+   "type": "tf",
+   "difficulty": 1,
+   "stem": "Dans le mot « jardinier », « -ier » est un préfixe.",
+   "answer": false,
+   "explanation": "« -ier » est placé après le radical « jardin » : c'est un suffixe. Un préfixe se place avant le radical, comme « re- » dans « refaire »."
+  },
+  {
+   "id": "FRAN-031",
+   "objective": "FRAN.4H.LEX.03",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Quelle figure de style trouve-t-on dans « Mukendi est fort comme un lion » ?",
+   "options": [
+    "comparaison",
+    "métaphore",
+    "personnification",
+    "hyperbole",
+    "litote"
+   ],
+   "correct": 0,
+   "explanation": "Deux éléments (Mukendi et le lion) sont rapprochés à l'aide de l'outil de comparaison « comme » : c'est une comparaison.",
+   "feedback": {
+    "1": "La métaphore rapproche deux éléments sans outil de comparaison ; ici, il y a « comme ».",
+    "2": "La personnification prête des traits humains à une chose ; Mukendi est déjà une personne.",
+    "4": "La litote dit moins pour suggérer plus."
+   }
+  },
+  {
+   "id": "FRAN-032",
+   "objective": "FRAN.4H.LEX.03",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Quelle figure de style trouve-t-on dans « Le fleuve Congo est un serpent d'argent qui traverse la forêt » ?",
+   "options": [
+    "comparaison",
+    "antithèse",
+    "métaphore",
+    "litote",
+    "anaphore"
+   ],
+   "correct": 2,
+   "explanation": "Le fleuve est assimilé à un serpent sans outil de comparaison : c'est une métaphore.",
+   "feedback": {
+    "0": "Il n'y a pas d'outil comme « comme » ou « tel » : ce n'est pas une comparaison.",
+    "1": "L'antithèse oppose deux idées contraires.",
+    "4": "L'anaphore répète un mot en début de phrase ou de vers."
+   }
+  },
+  {
+   "id": "FRAN-033",
+   "objective": "FRAN.4H.LEX.03",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Quelle figure de style trouve-t-on dans « Après le match, nous avons bu un verre ensemble » ?",
+   "options": [
+    "métaphore",
+    "personnification",
+    "comparaison",
+    "métonymie",
+    "hyperbole"
+   ],
+   "correct": 3,
+   "explanation": "On désigne le contenu (la boisson) par le contenant (le verre) : c'est une métonymie.",
+   "feedback": {
+    "0": "Il n'y a pas d'image fondée sur une ressemblance.",
+    "2": "Aucun outil de comparaison n'est employé.",
+    "4": "Il n'y a pas d'exagération."
+   }
+  },
+  {
+   "id": "FRAN-034",
+   "objective": "FRAN.4H.LEX.03",
+   "type": "mcq",
+   "difficulty": 5,
+   "stem": "Quelle figure de style trouve-t-on dans « Un silence assourdissant régnait dans la salle d'examen » ?",
+   "options": [
+    "antithèse",
+    "pléonasme",
+    "litote",
+    "chiasme",
+    "oxymore"
+   ],
+   "correct": 4,
+   "explanation": "Deux termes de sens contraire (silence et assourdissant) sont réunis dans le même groupe nominal : c'est un oxymore.",
+   "feedback": {
+    "0": "L'antithèse oppose des idées dans des parties distinctes de la phrase ; ici, les termes contraires sont collés dans le même groupe.",
+    "1": "Le pléonasme répète une même idée inutilement ; ici, les idées s'opposent.",
+    "3": "Le chiasme dispose les mots selon la structure A B B A."
+   }
+  },
+  {
+   "id": "FRAN-035",
+   "objective": "FRAN.4H.LEX.03",
+   "type": "tf",
+   "difficulty": 3,
+   "stem": "Dans la phrase « Je t'ai répété cent fois de fermer la porte », il y a une hyperbole.",
+   "answer": true,
+   "explanation": "« Cent fois » est une exagération volontaire pour insister : c'est une hyperbole."
+  },
+  {
+   "id": "FRAN-036",
+   "objective": "FRAN.4H.LEX.04",
+   "type": "mcq",
+   "difficulty": 1,
+   "stem": "Un texte écrit en vers, organisé en strophes et souvent rimé, appartient au genre :",
+   "options": [
+    "roman",
+    "poésie",
+    "théâtre",
+    "essai",
+    "nouvelle"
+   ],
+   "correct": 1,
+   "explanation": "Les vers, les strophes et les rimes sont les marques principales de la poésie.",
+   "feedback": {
+    "0": "Le roman est un long récit en prose.",
+    "2": "Le théâtre est écrit pour la scène, avec des répliques.",
+    "4": "La nouvelle est un récit court en prose."
+   }
+  },
+  {
+   "id": "FRAN-037",
+   "objective": "FRAN.4H.LEX.04",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Quel genre est écrit pour être joué sur une scène et se compose de répliques et de didascalies ?",
+   "options": [
+    "poésie",
+    "théâtre",
+    "conte",
+    "autobiographie",
+    "fable"
+   ],
+   "correct": 1,
+   "explanation": "Le théâtre est destiné à la représentation : les personnages parlent par répliques, et les didascalies donnent les indications de jeu.",
+   "feedback": {
+    "0": "La poésie n'utilise pas de didascalies.",
+    "2": "Le conte est un récit raconté par un narrateur.",
+    "3": "L'autobiographie est le récit de sa propre vie."
+   }
+  },
+  {
+   "id": "FRAN-038",
+   "objective": "FRAN.4H.LEX.04",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Un récit court en prose, centré sur un seul événement, avec peu de personnages et souvent une fin surprenante (la chute), est :",
+   "options": [
+    "une nouvelle",
+    "une épopée",
+    "un roman",
+    "un sonnet",
+    "un essai"
+   ],
+   "correct": 0,
+   "explanation": "La brièveté, l'action resserrée et la chute caractérisent la nouvelle.",
+   "feedback": {
+    "1": "L'épopée est un long récit, souvent en vers, qui célèbre des exploits héroïques.",
+    "2": "Le roman est un récit long, avec de nombreux personnages et événements.",
+    "3": "Le sonnet est un poème de quatorze vers."
+   }
+  },
+  {
+   "id": "FRAN-039",
+   "objective": "FRAN.4H.LEX.04",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "Dans quel genre l'auteur, le narrateur et le personnage principal sont-ils une seule et même personne réelle qui raconte sa propre vie ?",
+   "options": [
+    "biographie",
+    "autobiographie",
+    "roman historique",
+    "épopée",
+    "fable"
+   ],
+   "correct": 1,
+   "explanation": "Dans l'autobiographie, l'auteur raconte sa propre vie : auteur, narrateur et personnage principal se confondent.",
+   "feedback": {
+    "0": "La biographie raconte la vie d'une autre personne.",
+    "2": "Le roman historique est une fiction placée dans une époque passée.",
+    "4": "La fable est un court récit, souvent avec des animaux, suivi d'une morale."
+   }
+  },
+  {
+   "id": "FRAN-040",
+   "objective": "FRAN.4H.LEX.04",
+   "type": "tf",
+   "difficulty": 2,
+   "stem": "Une comédie se termine toujours par la mort du héros.",
+   "answer": false,
+   "explanation": "La comédie cherche à faire rire et se termine généralement de façon heureuse. C'est la tragédie qui se termine souvent par la mort du héros."
+  }
+ ],
+ "resources": [
+  {
+   "objective": "FRAN.4H.GRA.01",
+   "title": "Fiche : Le subjonctif présent",
+   "body": "Le subjonctif présent s'emploie surtout dans une subordonnée introduite par « que », après un verbe ou une expression de volonté, de nécessité, de doute ou de sentiment (il faut que, vouloir que, douter que, être content que), et après certaines conjonctions comme « bien que », « pour que », « avant que ». Pour le former, on part en général du radical de la 3e personne du pluriel de l'indicatif présent et on ajoute les terminaisons -e, -es, -e, -ions, -iez, -ent. Exemple : ils prennent, donc que je prenne, que nous prenions. Attention aux verbes irréguliers : être (que je sois, que nous soyons), avoir (que j'aie, que nous ayons), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache). Exemple : Il faut que nous soyons à l'école de Kisangani avant sept heures."
+  },
+  {
+   "objective": "FRAN.4H.GRA.02",
+   "title": "Fiche : L'accord du participe passé",
+   "body": "Avec l'auxiliaire « être », le participe passé s'accorde en genre et en nombre avec le sujet : Les filles sont parties. Avec l'auxiliaire « avoir », il ne s'accorde jamais avec le sujet ; il s'accorde avec le complément d'objet direct seulement si ce COD est placé avant le verbe : J'ai cueilli des fleurs, mais Les fleurs que j'ai cueillies sont belles. Le COD placé avant est souvent un pronom (que, la, les). Pour les verbes pronominaux, on cherche le COD : Elle s'est lavée (elle a lavé elle-même), mais Elle s'est lavé les mains (le COD « les mains » est après). Suivi d'un infinitif, le participe s'accorde si le COD placé avant fait l'action de l'infinitif : La chanteuse que j'ai entendue chanter."
+  },
+  {
+   "objective": "FRAN.4H.GRA.03",
+   "title": "Fiche : Les propositions subordonnées",
+   "body": "Une proposition subordonnée dépend d'une proposition principale. On en distingue plusieurs sortes. La relative est introduite par un pronom relatif (qui, que, dont, où) et complète un nom appelé antécédent : La maison que j'habite est à Limete. La complétive est introduite par la conjonction « que » et complète souvent un verbe : Je sais que tu viendras. L'interrogative indirecte rapporte une question, après un verbe comme « demander » ou « savoir » ; elle commence par « si » ou un mot interrogatif : Je me demande où il est. La circonstancielle indique une circonstance : le temps (quand), la cause (parce que, puisque), le but (pour que), la conséquence (si bien que), la concession (bien que), la condition (si). Exemple : Parce qu'il pleuvait, nous sommes restés."
+  },
+  {
+   "objective": "FRAN.4H.GRA.04",
+   "title": "Fiche : Du discours direct au discours indirect",
+   "body": "Au discours indirect, on supprime les guillemets et les deux-points, et les paroles deviennent une subordonnée. Une affirmation est introduite par « que », une question totale par « si », une question partielle par le mot interrogatif (où, quand, pourquoi), un ordre par « de » suivi de l'infinitif. Les pronoms et les possessifs changent selon la personne : « je » devient souvent « il » ou « elle », « mon » devient « son ». Si le verbe introducteur est au passé, les temps changent : présent devient imparfait, passé composé devient plus-que-parfait, futur devient conditionnel. Les repères de temps changent aussi : aujourd'hui devient ce jour-là, hier devient la veille, demain devient le lendemain. Exemple : Il a dit : « Je viendrai demain. » devient Il a dit qu'il viendrait le lendemain."
+  },
+  {
+   "objective": "FRAN.4H.LEX.01",
+   "title": "Fiche : Synonymes et antonymes",
+   "body": "Deux synonymes sont des mots de même nature qui ont un sens identique ou très proche : beau et joli, commencer et débuter. Ils permettent d'éviter les répétitions, mais ils ne sont pas toujours interchangeables : il faut vérifier le contexte et le niveau de langue. Deux antonymes sont des mots de même nature dont le sens est contraire : chaud et froid, ouvrir et fermer, généreux et avare. Un antonyme peut aussi se former avec un préfixe : possible et impossible, faire et défaire. Attention : un mot qui a plusieurs sens peut avoir plusieurs antonymes. Une voix forte s'oppose à une voix faible, mais un café fort s'oppose à un café léger. Exemple : Le trajet entre Kinshasa et Matadi semblait long ; le retour nous a paru court."
+  },
+  {
+   "objective": "FRAN.4H.LEX.02",
+   "title": "Fiche : La dérivation",
+   "body": "La dérivation consiste à former un mot nouveau en ajoutant un ou plusieurs éléments à un radical. Le préfixe se place avant le radical et modifie le sens sans changer la classe du mot : faire donne refaire, possible donne impossible. Le suffixe se place après le radical et change souvent la classe du mot : laver (verbe) donne lavage (nom) et lavable (adjectif). Quelques suffixes utiles : -eur pour la personne qui agit (nageur), -age pour l'action (lavage), -able pour la possibilité (mangeable), -ment pour former des adverbes (rapidement). Dans la dérivation parasynthétique, on ajoute en même temps un préfixe et un suffixe : barque donne embarquer, terre donne atterrir. Exemple : Le pêcheur de Kisangani a embarqué son filet."
+  },
+  {
+   "objective": "FRAN.4H.LEX.03",
+   "title": "Fiche : Les principales figures de style",
+   "body": "Une figure de style est une façon de s'exprimer qui rend le message plus fort ou plus imagé. La comparaison rapproche deux éléments avec un outil (comme, tel, pareil à) : Il court comme le vent. La métaphore fait le même rapprochement sans outil : Ses yeux sont deux étoiles. La personnification prête des traits humains à une chose : La forêt chante. L'hyperbole exagère : J'ai attendu mille ans. La litote dit moins pour faire entendre plus : Ce n'est pas mauvais. La métonymie désigne une chose par une autre qui lui est liée : boire un verre. L'antithèse oppose deux idées, et l'oxymore réunit deux termes contraires dans un même groupe : une douce violence. Exemple : Le soleil de Kinshasa nous écrase, c'est une hyperbole."
+  },
+  {
+   "objective": "FRAN.4H.LEX.04",
+   "title": "Fiche : Les genres littéraires",
+   "body": "On classe les textes littéraires en grands genres. Le genre narratif raconte une histoire par la voix d'un narrateur : le roman (récit long), la nouvelle (récit court avec une chute), le conte (récit merveilleux souvent transmis oralement), la fable (court récit suivi d'une morale). Le genre théâtral est écrit pour être joué : les personnages s'expriment par des répliques, et les didascalies indiquent les gestes et le décor ; on y trouve notamment la comédie, qui finit bien, et la tragédie, qui finit souvent par la mort du héros. Le genre poétique utilise souvent les vers, les rimes et les strophes. Le genre argumentatif défend une idée, comme l'essai. L'autobiographie raconte la vie de l'auteur lui-même. Exemple : un récit de vingt pages finissant par une surprise est une nouvelle."
+  }
+ ]
+}

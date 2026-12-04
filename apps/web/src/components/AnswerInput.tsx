@@ -12,6 +12,9 @@ export interface Item {
   config: Record<string, any>;
 }
 
+/** Options are labelled by on-screen position, so a shuffled item still reads A, B, C… */
+export const LETTERS = "ABCDEFGH";
+
 export const SUPPORTED = new Set(["single_choice", "multiple_response", "true_false", "numeric", "short_text", "cloze"]);
 
 /** Renders the stem plus the right input for the item's type. Calls onChange with a response payload (or null if incomplete). */
@@ -38,7 +41,7 @@ export function AnswerInput({ item, disabled, onChange, marks }: {
     </>
   );
 
-  const option = (o: { id: string; content: Doc }, kind: "radio" | "checkbox") => {
+  const option = (o: { id: string; content: Doc }, kind: "radio" | "checkbox", index: number) => {
     const checked = kind === "radio" ? choice === o.id : choices.includes(o.id);
     return (
       <label key={o.id} className={`option ${checked ? "checked" : ""} ${marks?.[o.id] ?? ""}`}>
@@ -47,7 +50,7 @@ export function AnswerInput({ item, disabled, onChange, marks }: {
             if (kind === "radio") { setChoice(o.id); onChange({ choice: o.id }); }
             else { const c = checked ? choices.filter((x) => x !== o.id) : [...choices, o.id]; setChoices(c); onChange(c.length ? { choices: c } : null); }
           }} />
-        <span className="option-id">{o.id}</span>
+        <span className="option-id">{LETTERS[index]}</span>
         <RichDoc doc={o.content} className="option-body" />
       </label>
     );
@@ -55,8 +58,8 @@ export function AnswerInput({ item, disabled, onChange, marks }: {
 
   let input: ReactNode;
   switch (item.type) {
-    case "single_choice": input = <div className="options" role="radiogroup">{item.config.options.map((o: any) => option(o, "radio"))}</div>; break;
-    case "multiple_response": input = <div className="options">{item.config.options.map((o: any) => option(o, "checkbox"))}</div>; break;
+    case "single_choice": input = <div className="options" role="radiogroup">{item.config.options.map((o: any, i: number) => option(o, "radio", i))}</div>; break;
+    case "multiple_response": input = <div className="options">{item.config.options.map((o: any, i: number) => option(o, "checkbox", i))}</div>; break;
     case "true_false":
       input = (
         <div className="options tf" role="radiogroup">

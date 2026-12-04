@@ -4,7 +4,10 @@ import { t, tr } from "../i18n";
 
 interface Node { id: string; parent_id: string | null; kind: string; code: string; title: Record<string, string>; position: number }
 
-export function Home({ me, onPractise }: { me: any; onPractise: (nodeId: string, title: string) => void }) {
+export function Home({ me, onPractise, onOpenClass }: { me: any; onPractise: (nodeId: string, title: string) => void; onOpenClass: (id: string) => void }) {
+  const [classes, setClasses] = useState<{ id: string; name: string; students: number }[] | null>(null);
+  const teaches = me.permissions.includes("class:read");
+  useEffect(() => { if (teaches) api<{ id: string; name: string; students: number }[]>("/classes").then(setClasses).catch(() => setClasses([])); }, [teaches]);
   const [nodes, setNodes] = useState<Node[] | null>(null);
   const [subject, setSubject] = useState<Node | null>(null);
 
@@ -22,12 +25,19 @@ export function Home({ me, onPractise }: { me: any; onPractise: (nodeId: string,
     const units = nodes.filter((n) => n.parent_id === subject.id);
     return units.flatMap((u) => nodes.filter((n) => n.parent_id === u.id).map((tp) => ({ unit: u, topic: tp })));
   }, [subject, nodes]);
-  const isStaff = me.permissions.includes("class:read") || me.platformRoles.length > 0;
+  const isStaff = !teaches && me.platformRoles.length > 0;
 
   return (
     <main>
       <h2>{t("home.hello", { name: me.user.display_name })}</h2>
       {isStaff && <p className="notice">{t("home.staffNote")}</p>}
+      {teaches && classes && classes.length > 0 && (
+        <section>
+          <h3>{t("report.myClasses")}</h3>
+          <div className="grid">{classes.map((c) => (
+            <button key={c.id} className="tile" onClick={() => onOpenClass(c.id)}>{c.name}<br /><small className="muted">{t("report.students", { n: c.students })}</small></button>))}
+          </div>
+        </section>)}
       {nodes === null && <p className="muted">{t("practice.loading")}</p>}
       {nodes?.length === 0 && <p className="muted">{t("home.noContent")}</p>}
       {!subject && subjects.length > 0 && (

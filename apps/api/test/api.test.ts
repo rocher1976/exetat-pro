@@ -194,6 +194,17 @@ describe("classes", () => {
     const me = await app.inject({ method: "GET", url: "/me", headers: { cookie: String(s.headers["set-cookie"]).split(";")[0]! } });
     expect(me.statusCode).toBe(401);
   });
+  it("teacher gets a class report for their class only", async () => {
+    const t = await login("prof-a@test.cd");
+    const ok = await call(t, "GET", `/classes/${f.classA}/report`);
+    expect(ok.statusCode, ok.body).toBe(200);
+    expect(ok.json().summary.students).toBeGreaterThanOrEqual(2);
+    expect(Array.isArray(ok.json().objectives)).toBe(true);
+    expect((await call(t, "GET", `/classes/${f.classB}/report`)).statusCode).toBe(404);
+    const s = await app.inject({ method: "POST", url: "/auth/student-login", payload: { classCode: "AAAAAA", username: "a1", password: PW } });
+    const sc = String(s.headers["set-cookie"]).split(";")[0]!;
+    expect((await call(sc, "GET", `/classes/${f.classA}/report`)).statusCode).toBe(403);
+  });
   it("teacher cannot manage another org's class", async () => {
     const t = await login("prof-a@test.cd");
     const r = await call(t, "POST", `/classes/${f.classB}/students`, { students: [{ displayName: "X", username: "xx" }] });

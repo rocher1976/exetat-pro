@@ -1,0 +1,833 @@
+{
+ "format": "exetat.curriculum/v1",
+ "sample": true,
+ "framework": {
+  "code": "RDC-DEMO",
+  "title": {
+   "fr": "[DÉMO] Programme de démonstration (fictif)",
+   "en": "[DEMO] Demonstration programme (fictional)"
+  },
+  "effectiveFrom": "2026-09-01"
+ },
+ "levels": [
+  {
+   "code": "3H",
+   "title": {
+    "fr": "[DÉMO] 3e Humanités",
+    "en": "[DEMO] Year 3"
+   }
+  },
+  {
+   "code": "4H",
+   "title": {
+    "fr": "[DÉMO] 4e Humanités",
+    "en": "[DEMO] Year 4"
+   }
+  }
+ ],
+ "tracks": [
+  {
+   "code": "SCI",
+   "title": {
+    "fr": "[DÉMO] Section scientifique",
+    "en": "[DEMO] Science section"
+   }
+  },
+  {
+   "code": "SCI-BC",
+   "title": {
+    "fr": "[DÉMO] Option Biologie-Chimie",
+    "en": "[DEMO] Biology-Chemistry"
+   },
+   "parent": "SCI",
+   "subjects": [
+    {
+     "subject": "MATH",
+     "coefficient": 3
+    },
+    {
+     "subject": "PHYS",
+     "coefficient": 3
+    },
+    {
+     "subject": "CHIM",
+     "coefficient": 5
+    },
+    {
+     "subject": "BIO",
+     "coefficient": 5
+    },
+    {
+     "subject": "FRAN",
+     "coefficient": 3
+    },
+    {
+     "subject": "HIST",
+     "coefficient": 1
+    }
+   ]
+  },
+  {
+   "code": "SCI-MP",
+   "title": {
+    "fr": "[DÉMO] Option Math-Physique",
+    "en": "[DEMO] Maths-Physics"
+   },
+   "parent": "SCI",
+   "subjects": [
+    {
+     "subject": "MATH",
+     "coefficient": 6
+    },
+    {
+     "subject": "PHYS",
+     "coefficient": 5
+    },
+    {
+     "subject": "CHIM",
+     "coefficient": 2
+    },
+    {
+     "subject": "BIO",
+     "coefficient": 2
+    },
+    {
+     "subject": "FRAN",
+     "coefficient": 3
+    },
+    {
+     "subject": "HIST",
+     "coefficient": 1
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "code": "MATH",
+   "title": {
+    "fr": "[DÉMO] Mathématiques",
+    "en": "[DEMO] Mathematics"
+   },
+   "units": [
+    {
+     "code": "MATH.4H.ANA",
+     "title": {
+      "fr": "Analyse",
+      "en": "Calculus"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "MATH.4H.ANA.DER",
+       "title": {
+        "fr": "Dérivées",
+        "en": "Derivatives"
+       },
+       "objectives": [
+        {
+         "code": "MATH.4H.ANA.01",
+         "title": {
+          "fr": "Dériver une fonction polynôme",
+          "en": "Differentiate a polynomial"
+         }
+        },
+        {
+         "code": "MATH.4H.ANA.02",
+         "title": {
+          "fr": "Calculer la pente d'une tangente",
+          "en": "Find the slope of a tangent"
+         }
+        }
+       ]
+      },
+      {
+       "code": "MATH.4H.ANA.FCT",
+       "title": {
+        "fr": "Fonctions et équations",
+        "en": "Functions and equations"
+       },
+       "objectives": [
+        {
+         "code": "MATH.4H.ANA.03",
+         "title": {
+          "fr": "Résoudre une équation du second degré",
+          "en": "Solve a quadratic equation"
+         }
+        },
+        {
+         "code": "MATH.4H.ANA.04",
+         "title": {
+          "fr": "Calculer l'image d'un réel par une fonction",
+          "en": "Evaluate a function"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "MATH.3H.GEO",
+     "title": {
+      "fr": "Géométrie et statistique",
+      "en": "Geometry and statistics"
+     },
+     "level": "3H",
+     "topics": [
+      {
+       "code": "MATH.3H.GEO.TRI",
+       "title": {
+        "fr": "Triangle rectangle",
+        "en": "Right triangle"
+       },
+       "objectives": [
+        {
+         "code": "MATH.3H.GEO.01",
+         "title": {
+          "fr": "Appliquer le théorème de Pythagore",
+          "en": "Apply Pythagoras' theorem"
+         }
+        },
+        {
+         "code": "MATH.3H.GEO.02",
+         "title": {
+          "fr": "Utiliser la trigonométrie dans le triangle rectangle",
+          "en": "Use right-triangle trigonometry"
+         }
+        }
+       ]
+      },
+      {
+       "code": "MATH.3H.GEO.STA",
+       "title": {
+        "fr": "Statistique et probabilités",
+        "en": "Statistics and probability"
+       },
+       "objectives": [
+        {
+         "code": "MATH.3H.GEO.03",
+         "title": {
+          "fr": "Calculer une probabilité simple",
+          "en": "Compute a simple probability"
+         }
+        },
+        {
+         "code": "MATH.3H.GEO.04",
+         "title": {
+          "fr": "Calculer la moyenne d'une série",
+          "en": "Compute a mean"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "PHYS",
+   "title": {
+    "fr": "[DÉMO] Physique",
+    "en": "[DEMO] Physics"
+   },
+   "units": [
+    {
+     "code": "PHYS.4H.MEC",
+     "title": {
+      "fr": "Mécanique",
+      "en": "Mechanics"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "PHYS.4H.MEC.CIN",
+       "title": {
+        "fr": "Cinématique",
+        "en": "Kinematics"
+       },
+       "objectives": [
+        {
+         "code": "PHYS.4H.MEC.01",
+         "title": {
+          "fr": "Utiliser les équations de la chute libre",
+          "en": "Use free-fall equations"
+         }
+        },
+        {
+         "code": "PHYS.4H.MEC.02",
+         "title": {
+          "fr": "Relier distance, vitesse et durée",
+          "en": "Relate distance, speed and time"
+         }
+        }
+       ]
+      },
+      {
+       "code": "PHYS.4H.MEC.DYN",
+       "title": {
+        "fr": "Dynamique et énergie",
+        "en": "Dynamics and energy"
+       },
+       "objectives": [
+        {
+         "code": "PHYS.4H.MEC.03",
+         "title": {
+          "fr": "Appliquer la deuxième loi de Newton",
+          "en": "Apply Newton's second law"
+         }
+        },
+        {
+         "code": "PHYS.4H.MEC.04",
+         "title": {
+          "fr": "Calculer une énergie cinétique",
+          "en": "Compute kinetic energy"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "PHYS.3H.ELE",
+     "title": {
+      "fr": "Électricité",
+      "en": "Electricity"
+     },
+     "level": "3H",
+     "topics": [
+      {
+       "code": "PHYS.3H.ELE.OHM",
+       "title": {
+        "fr": "Loi d'Ohm et résistances",
+        "en": "Ohm's law and resistors"
+       },
+       "objectives": [
+        {
+         "code": "PHYS.3H.ELE.01",
+         "title": {
+          "fr": "Appliquer la loi d'Ohm",
+          "en": "Apply Ohm's law"
+         }
+        },
+        {
+         "code": "PHYS.3H.ELE.02",
+         "title": {
+          "fr": "Associer des résistances en série et en parallèle",
+          "en": "Combine resistors"
+         }
+        }
+       ]
+      },
+      {
+       "code": "PHYS.3H.ELE.PUI",
+       "title": {
+        "fr": "Puissance et énergie électriques",
+        "en": "Electric power and energy"
+       },
+       "objectives": [
+        {
+         "code": "PHYS.3H.ELE.03",
+         "title": {
+          "fr": "Calculer une puissance électrique",
+          "en": "Compute electric power"
+         }
+        },
+        {
+         "code": "PHYS.3H.ELE.04",
+         "title": {
+          "fr": "Calculer une énergie électrique consommée",
+          "en": "Compute electric energy used"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CHIM",
+   "title": {
+    "fr": "[DÉMO] Chimie",
+    "en": "[DEMO] Chemistry"
+   },
+   "units": [
+    {
+     "code": "CHIM.4H.ACI",
+     "title": {
+      "fr": "Acides et bases",
+      "en": "Acids and bases"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "CHIM.4H.ACI.PH",
+       "title": {
+        "fr": "pH des solutions",
+        "en": "pH of solutions"
+       },
+       "objectives": [
+        {
+         "code": "CHIM.4H.ACI.01",
+         "title": {
+          "fr": "Calculer le pH d'un acide fort",
+          "en": "pH of a strong acid"
+         }
+        },
+        {
+         "code": "CHIM.4H.ACI.02",
+         "title": {
+          "fr": "Calculer le pH d'une base forte",
+          "en": "pH of a strong base"
+         }
+        }
+       ]
+      },
+      {
+       "code": "CHIM.4H.ACI.NEU",
+       "title": {
+        "fr": "Neutralisation",
+        "en": "Neutralisation"
+       },
+       "objectives": [
+        {
+         "code": "CHIM.4H.ACI.03",
+         "title": {
+          "fr": "Déterminer un volume à l'équivalence",
+          "en": "Find an equivalence volume"
+         }
+        },
+        {
+         "code": "CHIM.4H.ACI.04",
+         "title": {
+          "fr": "Identifier le caractère acide, basique ou neutre",
+          "en": "Classify acidic, basic or neutral"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "CHIM.3H.STO",
+     "title": {
+      "fr": "Quantité de matière",
+      "en": "Amount of substance"
+     },
+     "level": "3H",
+     "topics": [
+      {
+       "code": "CHIM.3H.STO.MOL",
+       "title": {
+        "fr": "La mole",
+        "en": "The mole"
+       },
+       "objectives": [
+        {
+         "code": "CHIM.3H.STO.01",
+         "title": {
+          "fr": "Calculer une masse molaire",
+          "en": "Compute a molar mass"
+         }
+        },
+        {
+         "code": "CHIM.3H.STO.02",
+         "title": {
+          "fr": "Calculer une quantité de matière",
+          "en": "Compute an amount in moles"
+         }
+        }
+       ]
+      },
+      {
+       "code": "CHIM.3H.STO.SOL",
+       "title": {
+        "fr": "Solutions",
+        "en": "Solutions"
+       },
+       "objectives": [
+        {
+         "code": "CHIM.3H.STO.03",
+         "title": {
+          "fr": "Calculer une concentration molaire",
+          "en": "Compute a molar concentration"
+         }
+        },
+        {
+         "code": "CHIM.3H.STO.04",
+         "title": {
+          "fr": "Calculer une dilution",
+          "en": "Compute a dilution"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "BIO",
+   "title": {
+    "fr": "[DÉMO] Biologie",
+    "en": "[DEMO] Biology"
+   },
+   "units": [
+    {
+     "code": "BIO.4H.GEN",
+     "title": {
+      "fr": "Génétique",
+      "en": "Genetics"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "BIO.4H.GEN.MEN",
+       "title": {
+        "fr": "Hérédité mendélienne",
+        "en": "Mendelian inheritance"
+       },
+       "objectives": [
+        {
+         "code": "BIO.4H.GEN.01",
+         "title": {
+          "fr": "Prévoir les résultats d'un croisement monohybride",
+          "en": "Predict a monohybrid cross"
+         }
+        },
+        {
+         "code": "BIO.4H.GEN.02",
+         "title": {
+          "fr": "Distinguer allèle dominant et récessif",
+          "en": "Dominant vs recessive alleles"
+         }
+        }
+       ]
+      },
+      {
+       "code": "BIO.4H.GEN.CEL",
+       "title": {
+        "fr": "ADN et division cellulaire",
+        "en": "DNA and cell division"
+       },
+       "objectives": [
+        {
+         "code": "BIO.4H.GEN.03",
+         "title": {
+          "fr": "Décrire la structure de l'ADN",
+          "en": "Describe DNA structure"
+         }
+        },
+        {
+         "code": "BIO.4H.GEN.04",
+         "title": {
+          "fr": "Comparer mitose et méiose",
+          "en": "Compare mitosis and meiosis"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "BIO.3H.PHY",
+     "title": {
+      "fr": "Physiologie humaine",
+      "en": "Human physiology"
+     },
+     "level": "3H",
+     "topics": [
+      {
+       "code": "BIO.3H.PHY.DIG",
+       "title": {
+        "fr": "Digestion",
+        "en": "Digestion"
+       },
+       "objectives": [
+        {
+         "code": "BIO.3H.PHY.01",
+         "title": {
+          "fr": "Identifier le rôle des enzymes digestives",
+          "en": "Role of digestive enzymes"
+         }
+        },
+        {
+         "code": "BIO.3H.PHY.02",
+         "title": {
+          "fr": "Localiser l'absorption des nutriments",
+          "en": "Where nutrients are absorbed"
+         }
+        }
+       ]
+      },
+      {
+       "code": "BIO.3H.PHY.CIR",
+       "title": {
+        "fr": "Circulation et respiration",
+        "en": "Circulation and respiration"
+       },
+       "objectives": [
+        {
+         "code": "BIO.3H.PHY.03",
+         "title": {
+          "fr": "Décrire la circulation sanguine",
+          "en": "Describe blood circulation"
+         }
+        },
+        {
+         "code": "BIO.3H.PHY.04",
+         "title": {
+          "fr": "Expliquer les échanges respiratoires",
+          "en": "Explain gas exchange"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "FRAN",
+   "title": {
+    "fr": "[DÉMO] Français",
+    "en": "[DEMO] French"
+   },
+   "units": [
+    {
+     "code": "FRAN.4H.GRA",
+     "title": {
+      "fr": "Grammaire",
+      "en": "Grammar"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "FRAN.4H.GRA.VER",
+       "title": {
+        "fr": "Le verbe",
+        "en": "The verb"
+       },
+       "objectives": [
+        {
+         "code": "FRAN.4H.GRA.01",
+         "title": {
+          "fr": "Conjuguer au subjonctif présent",
+          "en": "Present subjunctive"
+         }
+        },
+        {
+         "code": "FRAN.4H.GRA.02",
+         "title": {
+          "fr": "Accorder le participe passé",
+          "en": "Past participle agreement"
+         }
+        }
+       ]
+      },
+      {
+       "code": "FRAN.4H.GRA.PHR",
+       "title": {
+        "fr": "La phrase complexe",
+        "en": "Complex sentences"
+       },
+       "objectives": [
+        {
+         "code": "FRAN.4H.GRA.03",
+         "title": {
+          "fr": "Identifier les propositions subordonnées",
+          "en": "Identify subordinate clauses"
+         }
+        },
+        {
+         "code": "FRAN.4H.GRA.04",
+         "title": {
+          "fr": "Passer du discours direct au discours indirect",
+          "en": "Direct to reported speech"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "FRAN.4H.LEX",
+     "title": {
+      "fr": "Lexique et style",
+      "en": "Vocabulary and style"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "FRAN.4H.LEX.VOC",
+       "title": {
+        "fr": "Vocabulaire",
+        "en": "Vocabulary"
+       },
+       "objectives": [
+        {
+         "code": "FRAN.4H.LEX.01",
+         "title": {
+          "fr": "Reconnaître synonymes et antonymes",
+          "en": "Synonyms and antonyms"
+         }
+        },
+        {
+         "code": "FRAN.4H.LEX.02",
+         "title": {
+          "fr": "Former des mots par dérivation",
+          "en": "Word formation"
+         }
+        }
+       ]
+      },
+      {
+       "code": "FRAN.4H.LEX.STY",
+       "title": {
+        "fr": "Figures de style",
+        "en": "Figures of speech"
+       },
+       "objectives": [
+        {
+         "code": "FRAN.4H.LEX.03",
+         "title": {
+          "fr": "Identifier une figure de style",
+          "en": "Identify a figure of speech"
+         }
+        },
+        {
+         "code": "FRAN.4H.LEX.04",
+         "title": {
+          "fr": "Reconnaître les genres littéraires",
+          "en": "Recognise literary genres"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HIST",
+   "title": {
+    "fr": "[DÉMO] Histoire",
+    "en": "[DEMO] History"
+   },
+   "units": [
+    {
+     "code": "HIST.4H.RDC",
+     "title": {
+      "fr": "Histoire du Congo",
+      "en": "History of the Congo"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "HIST.4H.RDC.COL",
+       "title": {
+        "fr": "De l'État indépendant à la colonie",
+        "en": "Free State to colony"
+       },
+       "objectives": [
+        {
+         "code": "HIST.4H.RDC.01",
+         "title": {
+          "fr": "Situer l'État indépendant du Congo et le Congo belge",
+          "en": "Congo Free State and Belgian Congo"
+         }
+        },
+        {
+         "code": "HIST.4H.RDC.02",
+         "title": {
+          "fr": "Expliquer l'accession à l'indépendance (1960)",
+          "en": "Independence in 1960"
+         }
+        }
+       ]
+      },
+      {
+       "code": "HIST.4H.RDC.IND",
+       "title": {
+        "fr": "Le Congo indépendant",
+        "en": "The independent Congo"
+       },
+       "objectives": [
+        {
+         "code": "HIST.4H.RDC.03",
+         "title": {
+          "fr": "Identifier les acteurs de 1960",
+          "en": "Key figures of 1960"
+         }
+        },
+        {
+         "code": "HIST.4H.RDC.04",
+         "title": {
+          "fr": "Situer les grandes étapes depuis 1960",
+          "en": "Main stages since 1960"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "HIST.4H.MON",
+     "title": {
+      "fr": "Histoire du monde",
+      "en": "World history"
+     },
+     "level": "4H",
+     "topics": [
+      {
+       "code": "HIST.4H.MON.GUE",
+       "title": {
+        "fr": "Les guerres mondiales",
+        "en": "The world wars"
+       },
+       "objectives": [
+        {
+         "code": "HIST.4H.MON.01",
+         "title": {
+          "fr": "Situer la Première Guerre mondiale",
+          "en": "The First World War"
+         }
+        },
+        {
+         "code": "HIST.4H.MON.02",
+         "title": {
+          "fr": "Situer la Seconde Guerre mondiale",
+          "en": "The Second World War"
+         }
+        }
+       ]
+      },
+      {
+       "code": "HIST.4H.MON.DEC",
+       "title": {
+        "fr": "Décolonisation et coopération",
+        "en": "Decolonisation and cooperation"
+       },
+       "objectives": [
+        {
+         "code": "HIST.4H.MON.03",
+         "title": {
+          "fr": "Expliquer la décolonisation de l'Afrique",
+          "en": "African decolonisation"
+         }
+        },
+        {
+         "code": "HIST.4H.MON.04",
+         "title": {
+          "fr": "Identifier les organisations internationales",
+          "en": "International organisations"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

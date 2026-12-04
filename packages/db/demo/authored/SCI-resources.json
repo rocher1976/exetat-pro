@@ -1,0 +1,124 @@
+{
+  "resources": [
+    {
+      "objective": "MATH.4H.ANA.01",
+      "title": "Fiche : Dériver une fonction polynôme",
+      "body": "Dériver un polynôme consiste à dériver chacun de ses termes séparément. On retient trois règles : la dérivée d'une constante est nulle, $(x^n)' = n\\,x^{n-1}$, et $(k\\,u)' = k\\,u'$ pour un réel $k$. La dérivée d'une somme est la somme des dérivées : $(u+v)' = u' + v'$. Ainsi, un polynôme de degré $n$ a pour dérivée un polynôme de degré $n-1$. Exemple : soit $f(x) = 3x^3 - 5x^2 + 2x - 7$. On dérive terme par terme : $3x^3$ donne $9x^2$, $-5x^2$ donne $-10x$, $2x$ donne $2$ et $-7$ donne $0$. D'où $f'(x) = 9x^2 - 10x + 2$. Pour calculer le nombre dérivé en 2, on remplace : $f'(2) = 9 \\times 4 - 10 \\times 2 + 2 = 18$. Pensez à vérifier le signe de chaque terme avant de simplifier."
+    },
+    {
+      "objective": "MATH.4H.ANA.02",
+      "title": "Fiche : Calculer la pente d'une tangente",
+      "body": "La pente (ou coefficient directeur) de la tangente à la courbe d'une fonction $f$ au point d'abscisse $a$ est égale au nombre dérivé $f'(a)$. L'équation de cette tangente s'écrit $y = f'(a)\\,(x - a) + f(a)$. Méthode : calculer $f'(x)$, puis $f'(a)$ pour obtenir la pente, puis $f(a)$ pour l'ordonnée du point de contact. Exemple : soit $f(x) = x^2 - 4x + 1$ et $a = 3$. On a $f'(x) = 2x - 4$, donc la pente vaut $f'(3) = 2 \\times 3 - 4 = 2$. Le point de contact a pour ordonnée $f(3) = 9 - 12 + 1 = -2$. La tangente a pour équation $y = 2(x - 3) - 2$, soit $y = 2x - 8$. Une pente positive indique que la fonction est croissante au voisinage de ce point ; une pente nulle signale une tangente horizontale."
+    },
+    {
+      "objective": "MATH.4H.ANA.03",
+      "title": "Fiche : Résoudre une équation du second degré",
+      "body": "Une équation du second degré s'écrit $a x^2 + b x + c = 0$ avec $a \\neq 0$. On calcule le discriminant $\\Delta = b^2 - 4ac$. Si $\\Delta > 0$, il y a deux solutions réelles $x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$. Si $\\Delta = 0$, une solution double $x_0 = -\\frac{b}{2a}$. Si $\\Delta < 0$, aucune solution réelle. Exemple : résoudre $2x^2 - 7x + 3 = 0$. Ici $a = 2$, $b = -7$, $c = 3$. On obtient $\\Delta = 49 - 24 = 25$, donc $\\sqrt{\\Delta} = 5$. Les solutions sont $x_1 = \\frac{7 - 5}{4} = 0{,}5$ et $x_2 = \\frac{7 + 5}{4} = 3$. Vérification : $2 \\times 9 - 21 + 3 = 0$. Contrôlez toujours une solution en la remplaçant dans l'équation de départ."
+    },
+    {
+      "objective": "MATH.4H.ANA.04",
+      "title": "Fiche : Calculer l'image d'un réel par une fonction",
+      "body": "L'image d'un réel $a$ par une fonction $f$ est le nombre $f(a)$ obtenu en remplaçant $x$ par $a$ dans l'expression de $f$. Il faut d'abord vérifier que $a$ appartient au domaine de définition (par exemple, pas de division par zéro). Lorsque $a$ est négatif, on le place entre parenthèses pour éviter les erreurs de signe, surtout avec les puissances. Exemple : soit $f(x) = x^2 - 3x + 5$. Calculons l'image de $-2$ : $f(-2) = (-2)^2 - 3 \\times (-2) + 5 = 4 + 6 + 5 = 15$. L'image de $-2$ est donc 15, et le point $(-2\\,;\\,15)$ appartient à la courbe de $f$. De même, $f(3) = 9 - 9 + 5 = 5$. Attention : $(-2)^2 = 4$ alors que $-2^2 = -4$ ; les parenthèses changent le résultat."
+    },
+    {
+      "objective": "MATH.3H.GEO.01",
+      "title": "Fiche : Appliquer le théorème de Pythagore",
+      "body": "Dans un triangle rectangle, le carré de l'hypoténuse (le côté opposé à l'angle droit, le plus long) est égal à la somme des carrés des deux autres côtés. Si le triangle $ABC$ est rectangle en $A$, alors $BC^2 = AB^2 + AC^2$. On utilise ce théorème pour calculer une longueur manquante. Sa réciproque permet de prouver qu'un triangle est rectangle. Exemple : un triangle est rectangle en $A$ avec $AB = 5$ cm et $AC = 12$ cm. On calcule $BC^2 = 5^2 + 12^2 = 25 + 144 = 169$, donc $BC = \\sqrt{169} = 13$ cm. Si l'on connaît l'hypoténuse et un côté, on soustrait : avec $BC = 13$ cm et $AB = 5$ cm, $AC^2 = 169 - 25 = 144$, d'où $AC = 12$ cm. Identifiez toujours l'hypoténuse avant d'écrire l'égalité."
+    },
+    {
+      "objective": "MATH.3H.GEO.02",
+      "title": "Fiche : Utiliser la trigonométrie dans le triangle rectangle",
+      "body": "Dans un triangle rectangle, pour un angle aigu $\\alpha$, on définit trois rapports : $\\sin\\alpha = \\frac{\\text{opposé}}{\\text{hypoténuse}}$, $\\cos\\alpha = \\frac{\\text{adjacent}}{\\text{hypoténuse}}$ et $\\tan\\alpha = \\frac{\\text{opposé}}{\\text{adjacent}}$. On choisit le rapport qui relie la longueur cherchée aux données connues. Exemple : dans un triangle rectangle, l'hypoténuse mesure 10 cm et un angle aigu vaut $30^\\circ$. Le côté opposé à cet angle vaut $10 \\times \\sin 30^\\circ = 10 \\times 0{,}5 = 5$ cm. Le côté adjacent vaut $10 \\times \\cos 30^\\circ \\approx 10 \\times 0{,}866 = 8{,}66$ cm. On peut vérifier avec Pythagore : $5^2 + 8{,}66^2 \\approx 100 = 10^2$. Réglez la calculatrice en mode degrés avant tout calcul."
+    },
+    {
+      "objective": "MATH.3H.GEO.03",
+      "title": "Fiche : Calculer une probabilité simple",
+      "body": "Lorsque toutes les issues d'une expérience aléatoire ont la même chance de se produire (équiprobabilité), la probabilité d'un événement $A$ vaut $P(A) = \\frac{\\text{nombre d'issues favorables}}{\\text{nombre total d'issues}}$. Une probabilité est toujours comprise entre 0 et 1. L'événement contraire $\\bar{A}$ vérifie $P(\\bar{A}) = 1 - P(A)$. Exemple : une urne contient 4 boules rouges et 6 boules bleues, indiscernables au toucher. On tire une boule au hasard. Il y a $4 + 6 = 10$ issues possibles, dont 4 favorables à l'événement « obtenir une boule rouge ». Donc $P(R) = \\frac{4}{10} = 0{,}4$. La probabilité de tirer une boule bleue est $P(B) = 1 - 0{,}4 = 0{,}6$. On peut aussi l'exprimer en pourcentage : 40 % pour le rouge et 60 % pour le bleu."
+    },
+    {
+      "objective": "MATH.3H.GEO.04",
+      "title": "Fiche : Calculer la moyenne d'une série",
+      "body": "La moyenne d'une série statistique est la somme des valeurs divisée par l'effectif total : $\\bar{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n}$. Quand les valeurs sont accompagnées d'effectifs ou de coefficients $n_i$, on calcule une moyenne pondérée : $\\bar{x} = \\frac{\\sum n_i\\,x_i}{\\sum n_i}$. Exemple : un élève obtient 8 en chimie (coefficient 2), 12 en physique (coefficient 3) et 15 en mathématiques (coefficient 5). La somme pondérée vaut $8 \\times 2 + 12 \\times 3 + 15 \\times 5 = 16 + 36 + 75 = 127$. La somme des coefficients vaut $2 + 3 + 5 = 10$. La moyenne est donc $\\bar{x} = \\frac{127}{10} = 12{,}7$. Sans coefficients, la moyenne serait $\\frac{8 + 12 + 15}{3} \\approx 11{,}67$ : les coefficients donnent plus de poids aux matières importantes."
+    },
+    {
+      "objective": "PHYS.4H.MEC.01",
+      "title": "Fiche : Utiliser les équations de la chute libre",
+      "body": "Un corps est en chute libre lorsqu'il n'est soumis qu'à son poids (on néglige la résistance de l'air). Son mouvement est rectiligne uniformément accéléré, d'accélération $g \\approx 9{,}8\\ \\mathrm{m/s^2}$. Lâché sans vitesse initiale, sa vitesse après une durée $t$ est $v = g\\,t$ et la hauteur parcourue est $h = \\frac{1}{2}\\,g\\,t^2$. On en déduit aussi $v^2 = 2\\,g\\,h$. Exemple : une pierre est lâchée du haut d'un pont et touche l'eau après 3 s. Sa vitesse à l'arrivée vaut $v = 9{,}8 \\times 3 = 29{,}4\\ \\mathrm{m/s}$. La hauteur de chute est $h = \\frac{1}{2} \\times 9{,}8 \\times 3^2 = 44{,}1\\ \\mathrm{m}$. Vérification : $v^2 = 864{,}36$ et $2\\,g\\,h = 2 \\times 9{,}8 \\times 44{,}1 = 864{,}36$. La masse de l'objet n'intervient pas dans ces équations."
+    },
+    {
+      "objective": "PHYS.4H.MEC.02",
+      "title": "Fiche : Relier distance, vitesse et durée",
+      "body": "Pour un mouvement uniforme, la distance parcourue $d$, la vitesse $v$ et la durée $t$ sont liées par $d = v\\,t$, d'où $v = \\frac{d}{t}$ et $t = \\frac{d}{v}$. Dans le Système international, $d$ s'exprime en mètres, $t$ en secondes et $v$ en $\\mathrm{m/s}$. Pour passer des $\\mathrm{km/h}$ aux $\\mathrm{m/s}$, on divise par 3,6. Exemple : un bus roule à vitesse constante de 90 km/h pendant 12 minutes. On convertit : $v = \\frac{90}{3{,}6} = 25\\ \\mathrm{m/s}$ et $t = 12 \\times 60 = 720\\ \\mathrm{s}$. La distance parcourue est $d = 25 \\times 720 = 18\\,000\\ \\mathrm{m}$, soit 18 km. Contrôle en km/h : $90 \\times 0{,}2 = 18$ km, car 12 minutes valent 0,2 h. Convertissez toujours les unités avant de calculer pour éviter des résultats absurdes."
+    },
+    {
+      "objective": "PHYS.4H.MEC.03",
+      "title": "Fiche : Appliquer la deuxième loi de Newton",
+      "body": "La deuxième loi de Newton (principe fondamental de la dynamique) affirme que la somme des forces extérieures appliquées à un corps est égale au produit de sa masse par son accélération : $\\sum \\vec{F} = m\\,\\vec{a}$. En projection sur l'axe du mouvement, on écrit $F = m\\,a$, avec $F$ en newtons (N), $m$ en kilogrammes et $a$ en $\\mathrm{m/s^2}$. Plus la masse est grande, plus il faut de force pour obtenir la même accélération. Exemple : une voiture de 1200 kg accélère à $2{,}5\\ \\mathrm{m/s^2}$ sur une route horizontale. La force résultante nécessaire vaut $F = 1200 \\times 2{,}5 = 3000\\ \\mathrm{N}$. Inversement, si une force résultante de 600 N agit sur la même voiture, l'accélération sera $a = \\frac{600}{1200} = 0{,}5\\ \\mathrm{m/s^2}$. Faites toujours le bilan des forces avant d'appliquer la loi."
+    },
+    {
+      "objective": "PHYS.4H.MEC.04",
+      "title": "Fiche : Calculer une énergie cinétique",
+      "body": "L'énergie cinétique est l'énergie que possède un corps du fait de son mouvement. Pour un corps de masse $m$ animé d'une vitesse $v$, elle vaut $E_c = \\frac{1}{2}\\,m\\,v^2$, en joules (J) si $m$ est en kilogrammes et $v$ en $\\mathrm{m/s}$. Elle dépend du carré de la vitesse : doubler la vitesse multiplie l'énergie cinétique par quatre. Exemple : une voiture de 1000 kg roule à 72 km/h, soit $v = \\frac{72}{3{,}6} = 20\\ \\mathrm{m/s}$. Son énergie cinétique vaut $E_c = \\frac{1}{2} \\times 1000 \\times 20^2 = 200\\,000\\ \\mathrm{J}$, soit 200 kJ. À 144 km/h (40 m/s), elle atteindrait $\\frac{1}{2} \\times 1000 \\times 40^2 = 800\\,000\\ \\mathrm{J}$. Cela explique pourquoi les distances de freinage augmentent fortement avec la vitesse."
+    },
+    {
+      "objective": "PHYS.3H.ELE.01",
+      "title": "Fiche : Appliquer la loi d'Ohm",
+      "body": "La loi d'Ohm relie la tension $U$ aux bornes d'un conducteur ohmique, sa résistance $R$ et l'intensité $I$ du courant qui le traverse : $U = R\\,I$. Les unités sont le volt (V) pour $U$, l'ohm ($\\Omega$) pour $R$ et l'ampère (A) pour $I$. On en déduit $I = \\frac{U}{R}$ et $R = \\frac{U}{I}$. Exemple : un résistor de $220\\ \\Omega$ est traversé par un courant de 50 mA. On convertit d'abord : $I = 0{,}05\\ \\mathrm{A}$. La tension à ses bornes vaut $U = 220 \\times 0{,}05 = 11\\ \\mathrm{V}$. Si l'on applique maintenant 22 V aux bornes du même résistor, l'intensité devient $I = \\frac{22}{220} = 0{,}1\\ \\mathrm{A}$. La tension et l'intensité sont proportionnelles : la caractéristique $U = f(I)$ est une droite passant par l'origine."
+    },
+    {
+      "objective": "PHYS.3H.ELE.02",
+      "title": "Fiche : Associer des résistances en série et en parallèle",
+      "body": "En série, les résistances sont traversées par le même courant et la résistance équivalente est la somme : $R_{eq} = R_1 + R_2 + \\dots$. En parallèle (dérivation), elles sont soumises à la même tension et les inverses s'additionnent : $\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}$. Pour deux résistances, cela donne $R_{eq} = \\frac{R_1\\,R_2}{R_1 + R_2}$. Exemple : avec $R_1 = 60\\ \\Omega$ et $R_2 = 30\\ \\Omega$. En série : $R_{eq} = 60 + 30 = 90\\ \\Omega$. En parallèle : $R_{eq} = \\frac{60 \\times 30}{60 + 30} = \\frac{1800}{90} = 20\\ \\Omega$. On remarque que la résistance équivalente en parallèle est toujours plus petite que la plus petite des résistances, tandis qu'en série elle est plus grande que la plus grande."
+    },
+    {
+      "objective": "PHYS.3H.ELE.03",
+      "title": "Fiche : Calculer une puissance électrique",
+      "body": "La puissance électrique reçue par un appareil traduit la rapidité avec laquelle il consomme de l'énergie. En courant continu (et pour un appareil résistif en alternatif), elle vaut $P = U\\,I$, en watts (W). Pour un conducteur ohmique, en combinant avec la loi d'Ohm, on obtient aussi $P = R\\,I^2 = \\frac{U^2}{R}$. Exemple : un fer à repasser branché sur le secteur de 220 V est parcouru par un courant de 5 A. Sa puissance vaut $P = 220 \\times 5 = 1100\\ \\mathrm{W}$, soit 1,1 kW. Sa résistance est $R = \\frac{220}{5} = 44\\ \\Omega$ ; on vérifie que $R\\,I^2 = 44 \\times 25 = 1100\\ \\mathrm{W}$. La puissance nominale inscrite sur un appareil permet de choisir un fusible adapté : ici, $I = \\frac{P}{U} = 5\\ \\mathrm{A}$."
+    },
+    {
+      "objective": "PHYS.3H.ELE.04",
+      "title": "Fiche : Calculer une énergie électrique consommée",
+      "body": "L'énergie électrique consommée par un appareil de puissance $P$ fonctionnant pendant une durée $t$ vaut $E = P\\,t$. Dans le Système international, $E$ s'exprime en joules si $P$ est en watts et $t$ en secondes. Les fournisseurs d'électricité utilisent le kilowattheure : $1\\ \\mathrm{kWh} = 3{,}6 \\times 10^6\\ \\mathrm{J}$. Exemple : un chauffe-eau de 1500 W fonctionne pendant 2 heures. En kilowattheures : $E = 1{,}5 \\times 2 = 3\\ \\mathrm{kWh}$. En joules : $E = 1500 \\times 7200 = 1{,}08 \\times 10^7\\ \\mathrm{J}$, car 2 h valent 7200 s. On vérifie : $3 \\times 3{,}6 \\times 10^6 = 1{,}08 \\times 10^7$. Si le kilowattheure coûte 150 francs congolais, la facture de cet usage vaut $3 \\times 150 = 450$ FC."
+    },
+    {
+      "objective": "CHIM.4H.ACI.01",
+      "title": "Fiche : Calculer le pH d'un acide fort",
+      "body": "Un acide fort, comme l'acide chlorhydrique $\\ce{HCl}$, réagit totalement avec l'eau : $\\ce{HCl + H2O -> H3O+ + Cl-}$. Pour un monoacide fort de concentration $C$, on a donc $[\\ce{H3O+}] = C$ et $\\mathrm{pH} = -\\log C$. Cette relation est valable pour des concentrations comprises environ entre $10^{-6}$ et $10^{-1}\\ \\mathrm{mol/L}$. Exemple : une solution d'acide chlorhydrique a une concentration $C = 2{,}5 \\times 10^{-3}\\ \\mathrm{mol/L}$. Son pH vaut $\\mathrm{pH} = -\\log(2{,}5 \\times 10^{-3}) \\approx 2{,}60$. Autre cas simple : pour $C = 0{,}01\\ \\mathrm{mol/L}$, $\\mathrm{pH} = -\\log(10^{-2}) = 2$. Diluer dix fois un acide fort augmente son pH d'une unité. Le pH obtenu est inférieur à 7 : la solution est acide."
+    },
+    {
+      "objective": "CHIM.4H.ACI.02",
+      "title": "Fiche : Calculer le pH d'une base forte",
+      "body": "Une base forte, comme l'hydroxyde de sodium $\\ce{NaOH}$, se dissocie totalement dans l'eau : $\\ce{NaOH -> Na+ + OH-}$. Pour une monobase forte de concentration $C$, on a $[\\ce{OH-}] = C$. À 25 °C, le produit ionique de l'eau donne $[\\ce{H3O+}]\\,[\\ce{OH-}] = 10^{-14}$, d'où $\\mathrm{pH} = 14 + \\log C$. Exemple : une solution de soude a une concentration $C = 0{,}02\\ \\mathrm{mol/L}$. Son pH vaut $\\mathrm{pH} = 14 + \\log(0{,}02) \\approx 14 - 1{,}70 = 12{,}30$. On peut passer par le pOH : $\\mathrm{pOH} = -\\log(0{,}02) \\approx 1{,}70$, puis $\\mathrm{pH} = 14 - 1{,}70 = 12{,}30$. Le résultat est supérieur à 7, ce qui confirme le caractère basique. Diluer dix fois cette solution diminue son pH d'une unité."
+    },
+    {
+      "objective": "CHIM.4H.ACI.03",
+      "title": "Fiche : Déterminer un volume à l'équivalence",
+      "body": "Lors d'un dosage acido-basique, l'équivalence est atteinte quand les réactifs ont été introduits dans les proportions stœchiométriques. Pour un monoacide et une monobase, la quantité d'acide initiale égale la quantité de base versée : $C_a\\,V_a = C_b\\,V_{bE}$. On en déduit le volume équivalent $V_{bE} = \\frac{C_a\\,V_a}{C_b}$. Exemple : on dose 20 mL d'acide chlorhydrique de concentration $0{,}1\\ \\mathrm{mol/L}$ par une solution de soude à $0{,}08\\ \\mathrm{mol/L}$. Le volume de soude à l'équivalence vaut $V_{bE} = \\frac{0{,}1 \\times 20}{0{,}08} = 25\\ \\mathrm{mL}$. Les volumes peuvent rester en millilitres puisqu'ils apparaissent des deux côtés de l'égalité. Pour un acide fort dosé par une base forte, le pH à l'équivalence vaut 7 à 25 °C."
+    },
+    {
+      "objective": "CHIM.4H.ACI.04",
+      "title": "Fiche : Identifier le caractère acide, basique ou neutre",
+      "body": "À 25 °C, le pH d'une solution aqueuse permet de connaître son caractère. Si $\\mathrm{pH} < 7$, la solution est acide : $[\\ce{H3O+}] > [\\ce{OH-}]$. Si $\\mathrm{pH} = 7$, elle est neutre : $[\\ce{H3O+}] = [\\ce{OH-}] = 10^{-7}\\ \\mathrm{mol/L}$. Si $\\mathrm{pH} > 7$, elle est basique. On calcule le pH à partir de $\\mathrm{pH} = -\\log[\\ce{H3O+}]$, ou on le mesure avec un pH-mètre ou du papier indicateur. Exemple : une solution a une concentration $[\\ce{H3O+}] = 3{,}2 \\times 10^{-5}\\ \\mathrm{mol/L}$. Son pH vaut $-\\log(3{,}2 \\times 10^{-5}) \\approx 4{,}49$, inférieur à 7 : elle est acide. Une autre solution, avec $[\\ce{H3O+}] = 10^{-9}\\ \\mathrm{mol/L}$, a un pH de 9 : elle est basique. L'eau pure est neutre."
+    },
+    {
+      "objective": "CHIM.3H.STO.01",
+      "title": "Fiche : Calculer une masse molaire",
+      "body": "La masse molaire moléculaire $M$ d'une espèce chimique est la masse d'une mole de cette espèce, en $\\mathrm{g/mol}$. Elle s'obtient en additionnant les masses molaires atomiques de tous les atomes de la formule, en tenant compte des indices. Valeurs utiles : $M(\\ce{H}) = 1$, $M(\\ce{C}) = 12$, $M(\\ce{O}) = 16$, $M(\\ce{Na}) = 23$, $M(\\ce{S}) = 32$ et $M(\\ce{Cl}) = 35{,}5\\ \\mathrm{g/mol}$. Exemple : pour l'acide sulfurique $\\ce{H2SO4}$, on a 2 atomes d'hydrogène, 1 de soufre et 4 d'oxygène. Donc $M = 2 \\times 1 + 32 + 4 \\times 16 = 2 + 32 + 64 = 98\\ \\mathrm{g/mol}$. De même, pour le chlorure de sodium $\\ce{NaCl}$ : $M = 23 + 35{,}5 = 58{,}5\\ \\mathrm{g/mol}$. Lisez bien chaque indice : il multiplie l'atome qui le précède."
+    },
+    {
+      "objective": "CHIM.3H.STO.02",
+      "title": "Fiche : Calculer une quantité de matière",
+      "body": "La quantité de matière $n$ indique le nombre de moles d'une espèce chimique. Pour un échantillon de masse $m$ d'une espèce de masse molaire $M$, on a $n = \\frac{m}{M}$, avec $n$ en mol, $m$ en g et $M$ en $\\mathrm{g/mol}$. Une mole contient $N_A \\approx 6{,}02 \\times 10^{23}$ entités, donc le nombre d'entités est $N = n\\,N_A$. Exemple : on pèse 11,7 g de chlorure de sodium $\\ce{NaCl}$, de masse molaire $58{,}5\\ \\mathrm{g/mol}$. La quantité de matière vaut $n = \\frac{11{,}7}{58{,}5} = 0{,}2\\ \\mathrm{mol}$. Cet échantillon contient donc $0{,}2 \\times 6{,}02 \\times 10^{23} \\approx 1{,}2 \\times 10^{23}$ unités $\\ce{NaCl}$. Inversement, pour obtenir 0,5 mol de $\\ce{NaCl}$, il faut peser $m = n\\,M = 0{,}5 \\times 58{,}5 = 29{,}25$ g."
+    },
+    {
+      "objective": "CHIM.3H.STO.03",
+      "title": "Fiche : Calculer une concentration molaire",
+      "body": "La concentration molaire $C$ d'un soluté dans une solution est la quantité de matière de soluté dissoute par litre de solution : $C = \\frac{n}{V}$, en $\\mathrm{mol/L}$, avec $n$ en mol et $V$ en litres. Si l'on connaît la masse dissoute, on combine avec $n = \\frac{m}{M}$ pour obtenir $C = \\frac{m}{M\\,V}$. Exemple : on dissout 0,2 mol de chlorure de sodium dans de l'eau et on complète jusqu'à 500 mL de solution. On convertit le volume : $V = 0{,}5\\ \\mathrm{L}$. La concentration vaut $C = \\frac{0{,}2}{0{,}5} = 0{,}4\\ \\mathrm{mol/L}$. Cela correspond à $11{,}7$ g de sel, car $0{,}2 \\times 58{,}5 = 11{,}7$. Attention : $V$ est le volume de la solution finale, pas celui de l'eau ajoutée."
+    },
+    {
+      "objective": "CHIM.3H.STO.04",
+      "title": "Fiche : Calculer une dilution",
+      "body": "Diluer une solution consiste à lui ajouter du solvant : la quantité de soluté ne change pas, seule la concentration diminue. On a donc $n = C_1\\,V_1 = C_2\\,V_2$, où $C_1$ et $V_1$ concernent la solution mère prélevée, $C_2$ et $V_2$ la solution fille. Le facteur de dilution vaut $F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$. Exemple : on veut préparer 250 mL d'une solution à $0{,}1\\ \\mathrm{mol/L}$ à partir d'une solution mère à $2\\ \\mathrm{mol/L}$. Le volume à prélever est $V_1 = \\frac{C_2\\,V_2}{C_1} = \\frac{0{,}1 \\times 250}{2} = 12{,}5\\ \\mathrm{mL}$. Le facteur de dilution est $F = \\frac{2}{0{,}1} = 20$, et l'on vérifie que $\\frac{250}{12{,}5} = 20$. On prélève à la pipette, puis on complète avec de l'eau distillée jusqu'au trait de jauge de la fiole."
+    }
+  ]
+}

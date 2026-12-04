@@ -16,6 +16,16 @@
 - [x] `[SAMPLE]` seed: 2 tracks, 3 subjects, 9 questions, 4 resources
 - [x] Legacy MongoDB → drafts migration script (idempotent, per-row report, refuses ambiguous keys)
 
+## Demo milestone: generated data ✅
+- [x] Fictional curriculum: 6 subjects, 48 objectives, 2 tracks, mock-exam blueprints
+- [x] 240 science questions from code templates (answers computed, tested)
+- [x] 120 agent-written questions (biology, French, history), blind-checked by a second agent
+- [x] 48 lesson notes
+- [x] 3 schools, 9 classes, ~300 simulated students, one simulated term with 2 mock exams and offline syncing
+- [x] 6 simulated scanned papers with an answer-key manifest
+- [x] Teacher class report (API + screen) and a demo-data banner
+- [ ] Paper pipeline screens (capture, transcription, blind key check) using the simulated papers
+
 ## Milestone 2: assessment
 - [ ] Teacher assignments (manual / rule-based selection, windows, attempts, reveal policy)
 - [ ] Mock Examen d'État from blueprints (timed, end-only feedback, official-style scoring)

@@ -31,6 +31,59 @@ export async function classRoutes(app: FastifyInstance) {
        ORDER BY c.name`, [a.userId, a.orgRoles.includes("org_admin")])).rows);
   });
 
+  /**
+   * Five-minute class report: objectives the class has and hasn't mastered, students who need help.
+   * Mastery per student and objective = smoothed accuracy over their last 10 answers ((correct + 1) / (n + 2)),
+   * counted as mastered at ≥ 0.6. "Now" is the latest answer, so a demo database never looks stale.
+   */
+  app.get("/classes/:id/report", { preHandler: app.requirePerm("class:read") }, async (req) => {
+    const a = app.requireAuth(req);
+    const { id } = z.object({ id: z.string().uuid() }).parse(req.params);
+    return app.tx(req, async (tx) => {
+      await assertManages(tx, a, id);
+      const cls = (await tx.query(
+        `SELECT c.id, c.name, c.code, c.track_id, t.title AS track_title FROM classes c LEFT JOIN curriculum_nodes t ON t.id = c.track_id WHERE c.id = $1`, [id])).rows[0];
+      const base = `WITH st AS (SELECT user_id FROM class_members WHERE class_id = $1 AND role = 'student'),
+        now_ AS (SELECT coalesce(max(r.answered_at), now()) AS t FROM responses r WHERE r.user_id IN (SELECT user_id FROM st)),
+        ranked AS (
+          SELECT r.user_id, qo.objective_id, r.correct, r.answered_at,
+                 row_number() OVER (PARTITION BY r.user_id, qo.objective_id ORDER BY r.answered_at DESC) AS k
+          FROM responses r JOIN question_objectives qo ON qo.version_id = r.question_version_id AND qo.is_primary
+          WHERE r.user_id IN (SELECT user_id FROM st)),
+        mastery AS (
+          SELECT user_id, objective_id, count(*) AS n, (sum(correct::int) + 1)::float / (count(*) + 2) AS m
+          FROM ranked WHERE k <= 10 GROUP BY 1, 2)`;
+      const summary = (await tx.query(`${base}
+        SELECT (SELECT count(*) FROM st)::int AS students,
+               (SELECT count(DISTINCT r.user_id) FROM responses r, now_ WHERE r.user_id IN (SELECT user_id FROM st) AND r.answered_at > now_.t - interval '7 days')::int AS active_7d,
+               (SELECT count(*) FROM responses r, now_ WHERE r.user_id IN (SELECT user_id FROM st) AND r.answered_at > now_.t - interval '7 days')::int AS answers_7d,
+               (SELECT round(100 * avg((r.received_at > r.answered_at + interval '1 hour')::int)) FROM responses r WHERE r.user_id IN (SELECT user_id FROM st))::int AS offline_pct,
+               (SELECT t FROM now_) AS as_of`, [id])).rows[0];
+      const objectives = (await tx.query(`${base}
+        SELECT n.id, n.code, n.title, split_part(n.code, '.', 1) AS subject,
+               count(m.user_id)::int AS students_seen,
+               round(100 * avg((m.m >= 0.6)::int))::int AS mastered_pct,
+               round(100 * avg(m.m))::int AS avg_mastery
+        FROM curriculum_nodes n JOIN mastery m ON m.objective_id = n.id
+        GROUP BY n.id ORDER BY mastered_pct ASC, n.code`, [id])).rows;
+      const students = (await tx.query(`${base}
+        SELECT u.id, u.display_name, cm.username,
+               (SELECT count(*) FROM responses r WHERE r.user_id = u.id)::int AS answers,
+               (SELECT round(100 * avg(r.correct::int)) FROM responses r WHERE r.user_id = u.id)::int AS pct_correct,
+               (SELECT max(r.answered_at) FROM responses r WHERE r.user_id = u.id) AS last_active,
+               (SELECT json_agg(x) FROM (SELECT n.code, n.title FROM mastery m JOIN curriculum_nodes n ON n.id = m.objective_id
+                 WHERE m.user_id = u.id AND m.n >= 3 AND m.m < 0.5 ORDER BY m.m LIMIT 3) x) AS weakest
+        FROM class_members cm JOIN users u ON u.id = cm.user_id
+        WHERE cm.class_id = $1 AND cm.role = 'student'
+        ORDER BY pct_correct ASC NULLS FIRST, u.display_name`, [id])).rows;
+      const mocks = (await tx.query(
+        `SELECT (a.started_at AT TIME ZONE 'Africa/Kinshasa')::date AS day, count(*)::int AS students, round(100 * avg(a.score / nullif(a.max_score, 0)))::int AS avg_pct
+         FROM attempts a JOIN class_members cm ON cm.user_id = a.user_id AND cm.class_id = $1
+         WHERE a.mode = 'mock' AND a.submitted_at IS NOT NULL GROUP BY 1 ORDER BY 1`, [id])).rows;
+      return { class: cls, summary, objectives, students, mocks };
+    });
+  });
+
   app.post("/classes", { preHandler: app.requirePerm("class:write") }, async (req, reply) => {
     const a = app.requireAuth(req);
     const body = z.object({

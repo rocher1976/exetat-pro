@@ -1,0 +1,430 @@
+{
+ "subject": "HIST",
+ "instructions": "Answer each item. mcq: give the 0-based index of the single best option. tf: true or false.",
+ "items": [
+  {
+   "id": "HIST-001",
+   "type": "mcq",
+   "stem": "En quelle année l'État indépendant du Congo a-t-il été créé ?",
+   "options": [
+    "1885",
+    "1876",
+    "1908",
+    "1914",
+    "1960"
+   ]
+  },
+  {
+   "id": "HIST-002",
+   "type": "mcq",
+   "stem": "Qui était le souverain de l'État indépendant du Congo ?",
+   "options": [
+    "Albert Ier",
+    "Léopold II",
+    "Baudouin",
+    "Léopold Ier",
+    "Henry Morton Stanley"
+   ]
+  },
+  {
+   "id": "HIST-003",
+   "type": "mcq",
+   "stem": "En quelle année l'État indépendant du Congo est-il devenu le Congo belge ?",
+   "options": [
+    "1885",
+    "1898",
+    "1908",
+    "1919",
+    "1930"
+   ]
+  },
+  {
+   "id": "HIST-004",
+   "type": "mcq",
+   "stem": "Dans quelle ville s'est tenue la conférence internationale de 1884-1885 au terme de laquelle l'État indépendant du Congo a été reconnu par les puissances ?",
+   "options": [
+    "Bruxelles",
+    "Paris",
+    "Londres",
+    "Berlin",
+    "Lisbonne"
+   ]
+  },
+  {
+   "id": "HIST-005",
+   "type": "tf",
+   "stem": "L'État indépendant du Congo était une colonie appartenant à l'État belge."
+  },
+  {
+   "id": "HIST-006",
+   "type": "mcq",
+   "stem": "À quelle date le Congo a-t-il accédé à l'indépendance ?",
+   "options": [
+    "1er juillet 1960",
+    "4 janvier 1959",
+    "30 juin 1958",
+    "13 janvier 1960",
+    "30 juin 1960"
+   ]
+  },
+  {
+   "id": "HIST-007",
+   "type": "mcq",
+   "stem": "Les émeutes de Léopoldville, qui ont accéléré la marche vers l'indépendance, ont éclaté en janvier de quelle année ?",
+   "options": [
+    "1959",
+    "1957",
+    "1958",
+    "1960",
+    "1961"
+   ]
+  },
+  {
+   "id": "HIST-008",
+   "type": "mcq",
+   "stem": "En quelle année s'est tenue à Bruxelles la Table ronde politique qui a fixé la date de l'indépendance du Congo ?",
+   "options": [
+    "1958",
+    "1960",
+    "1956",
+    "1959",
+    "1961"
+   ]
+  },
+  {
+   "id": "HIST-009",
+   "type": "mcq",
+   "stem": "En décembre 1958, Patrice Lumumba participe à la Conférence des peuples africains. Dans quelle ville se tient-elle ?",
+   "options": [
+    "Lagos",
+    "Dakar",
+    "Accra",
+    "Le Caire",
+    "Addis-Abeba"
+   ]
+  },
+  {
+   "id": "HIST-010",
+   "type": "tf",
+   "stem": "Les premières élections législatives du Congo ont eu lieu en mai 1960, avant la proclamation de l'indépendance."
+  },
+  {
+   "id": "HIST-011",
+   "type": "mcq",
+   "stem": "Qui fut le premier Premier ministre du Congo indépendant ?",
+   "options": [
+    "Joseph Kasa-Vubu",
+    "Moïse Tshombe",
+    "Albert Kalonji",
+    "Patrice Lumumba",
+    "Cyrille Adoula"
+   ]
+  },
+  {
+   "id": "HIST-012",
+   "type": "mcq",
+   "stem": "Qui fut le premier président de la République du Congo indépendant ?",
+   "options": [
+    "Patrice Lumumba",
+    "Moïse Tshombe",
+    "Antoine Gizenga",
+    "Albert Kalonji",
+    "Joseph Kasa-Vubu"
+   ]
+  },
+  {
+   "id": "HIST-013",
+   "type": "mcq",
+   "stem": "Quel parti politique Patrice Lumumba dirigeait-il ?",
+   "options": [
+    "Le Mouvement national congolais (MNC)",
+    "L'ABAKO",
+    "La CONAKAT",
+    "Le Parti solidaire africain (PSA)",
+    "Le Parti national du progrès (PNP)"
+   ]
+  },
+  {
+   "id": "HIST-014",
+   "type": "mcq",
+   "stem": "La CONAKAT, dirigée par Moïse Tshombe, était principalement implantée dans quelle province ?",
+   "options": [
+    "Kasaï",
+    "Katanga",
+    "Équateur",
+    "Kivu",
+    "Léopoldville"
+   ]
+  },
+  {
+   "id": "HIST-015",
+   "type": "tf",
+   "stem": "Le roi des Belges présent à Léopoldville lors de la cérémonie de l'indépendance du 30 juin 1960 était Baudouin."
+  },
+  {
+   "id": "HIST-016",
+   "type": "mcq",
+   "stem": "En quelle année le pays a-t-il pris le nom de Zaïre ?",
+   "options": [
+    "1965",
+    "1967",
+    "1971",
+    "1974",
+    "1997"
+   ]
+  },
+  {
+   "id": "HIST-017",
+   "type": "mcq",
+   "stem": "En quelle année Joseph-Désiré Mobutu a-t-il pris le pouvoir ?",
+   "options": [
+    "1960",
+    "1963",
+    "1971",
+    "1965",
+    "1990"
+   ]
+  },
+  {
+   "id": "HIST-018",
+   "type": "mcq",
+   "stem": "En quelle année le pays a-t-il repris le nom de République démocratique du Congo ?",
+   "options": [
+    "1990",
+    "1992",
+    "1994",
+    "1999",
+    "1997"
+   ]
+  },
+  {
+   "id": "HIST-019",
+   "type": "mcq",
+   "stem": "En quelle année la ville de Léopoldville a-t-elle été rebaptisée Kinshasa ?",
+   "options": [
+    "1966",
+    "1960",
+    "1964",
+    "1971",
+    "1975"
+   ]
+  },
+  {
+   "id": "HIST-020",
+   "type": "tf",
+   "stem": "Le pays a pris le nom de Zaïre dès son indépendance en 1960."
+  },
+  {
+   "id": "HIST-021",
+   "type": "mcq",
+   "stem": "Quelles sont les dates de la Première Guerre mondiale ?",
+   "options": [
+    "1905-1910",
+    "1914-1918",
+    "1939-1945",
+    "1912-1916",
+    "1919-1923"
+   ]
+  },
+  {
+   "id": "HIST-022",
+   "type": "mcq",
+   "stem": "Dans quelle ville l'archiduc François-Ferdinand d'Autriche a-t-il été assassiné le 28 juin 1914 ?",
+   "options": [
+    "Vienne",
+    "Belgrade",
+    "Sarajevo",
+    "Berlin",
+    "Budapest"
+   ]
+  },
+  {
+   "id": "HIST-023",
+   "type": "mcq",
+   "stem": "À quelle date l'armistice qui met fin aux combats de la Première Guerre mondiale a-t-il été signé ?",
+   "options": [
+    "28 juin 1919",
+    "8 mai 1945",
+    "1er août 1914",
+    "11 novembre 1918",
+    "11 novembre 1919"
+   ]
+  },
+  {
+   "id": "HIST-024",
+   "type": "mcq",
+   "stem": "En 1916, les troupes de la Force publique du Congo belge s'emparent d'une ville importante de l'Afrique orientale allemande. Laquelle ?",
+   "options": [
+    "Nairobi",
+    "Mombasa",
+    "Kampala",
+    "Lusaka",
+    "Tabora"
+   ]
+  },
+  {
+   "id": "HIST-025",
+   "type": "tf",
+   "stem": "Le traité de Versailles, qui règle la paix avec l'Allemagne après la Première Guerre mondiale, a été signé en 1919."
+  },
+  {
+   "id": "HIST-026",
+   "type": "mcq",
+   "stem": "Quelles sont les dates de la Seconde Guerre mondiale ?",
+   "options": [
+    "1939-1945",
+    "1914-1918",
+    "1936-1940",
+    "1941-1946",
+    "1945-1950"
+   ]
+  },
+  {
+   "id": "HIST-027",
+   "type": "mcq",
+   "stem": "L'invasion de quel pays par l'Allemagne, en septembre 1939, entraîne l'entrée en guerre de la France et du Royaume-Uni ?",
+   "options": [
+    "La France",
+    "La Pologne",
+    "La Belgique",
+    "La Norvège",
+    "L'Autriche"
+   ]
+  },
+  {
+   "id": "HIST-028",
+   "type": "mcq",
+   "stem": "En quelle année l'attaque japonaise contre Pearl Harbor entraîne-t-elle l'entrée en guerre des États-Unis ?",
+   "options": [
+    "1939",
+    "1940",
+    "1941",
+    "1943",
+    "1944"
+   ]
+  },
+  {
+   "id": "HIST-029",
+   "type": "mcq",
+   "stem": "Pendant la Seconde Guerre mondiale, la mine de Shinkolobwe, au Katanga, a fourni aux États-Unis un minerai stratégique. Lequel ?",
+   "options": [
+    "Le cuivre",
+    "Le cobalt",
+    "Le diamant",
+    "L'uranium",
+    "L'or"
+   ]
+  },
+  {
+   "id": "HIST-030",
+   "type": "tf",
+   "stem": "En 1945, le Japon a capitulé avant l'Allemagne."
+  },
+  {
+   "id": "HIST-031",
+   "type": "mcq",
+   "stem": "La Côte-de-l'Or, devenue indépendante en 1957, a pris le nom de :",
+   "options": [
+    "Nigeria",
+    "Togo",
+    "Guinée",
+    "Sierra Leone",
+    "Ghana"
+   ]
+  },
+  {
+   "id": "HIST-032",
+   "type": "mcq",
+   "stem": "Quel dirigeant a conduit le Ghana à l'indépendance en 1957 ?",
+   "options": [
+    "Kwame Nkrumah",
+    "Jomo Kenyatta",
+    "Julius Nyerere",
+    "Léopold Sédar Senghor",
+    "Ahmed Sékou Touré"
+   ]
+  },
+  {
+   "id": "HIST-033",
+   "type": "mcq",
+   "stem": "Quelle année est souvent appelée « l'année de l'Afrique » parce qu'un grand nombre de pays africains, dont le Congo, y deviennent indépendants ?",
+   "options": [
+    "1957",
+    "1960",
+    "1958",
+    "1962",
+    "1975"
+   ]
+  },
+  {
+   "id": "HIST-034",
+   "type": "mcq",
+   "stem": "Le Rwanda et le Burundi, administrés par la Belgique, sont devenus indépendants en :",
+   "options": [
+    "1959",
+    "1960",
+    "1962",
+    "1961",
+    "1964"
+   ]
+  },
+  {
+   "id": "HIST-035",
+   "type": "tf",
+   "stem": "En 1958, la Guinée a refusé par référendum d'entrer dans la Communauté proposée par la France et est devenue indépendante la même année."
+  },
+  {
+   "id": "HIST-036",
+   "type": "mcq",
+   "stem": "En quelle année l'Organisation des Nations unies (ONU) a-t-elle été créée ?",
+   "options": [
+    "1919",
+    "1939",
+    "1948",
+    "1945",
+    "1963"
+   ]
+  },
+  {
+   "id": "HIST-037",
+   "type": "mcq",
+   "stem": "Dans quelle ville l'Organisation de l'unité africaine (OUA) a-t-elle été fondée en 1963 ?",
+   "options": [
+    "Accra",
+    "Le Caire",
+    "Lagos",
+    "Kinshasa",
+    "Addis-Abeba"
+   ]
+  },
+  {
+   "id": "HIST-038",
+   "type": "mcq",
+   "stem": "Où se trouvait le siège de la Société des Nations (SDN), créée après la Première Guerre mondiale ?",
+   "options": [
+    "Genève",
+    "New York",
+    "Paris",
+    "La Haye",
+    "Londres"
+   ]
+  },
+  {
+   "id": "HIST-039",
+   "type": "mcq",
+   "stem": "Sous quel sigle est connue l'opération de l'ONU déployée au Congo à partir de juillet 1960 ?",
+   "options": [
+    "MONUC",
+    "ONUC",
+    "FINUL",
+    "UNESCO",
+    "OUA"
+   ]
+  },
+  {
+   "id": "HIST-040",
+   "type": "tf",
+   "stem": "Le siège principal de l'Organisation des Nations unies se trouve à Genève."
+  }
+ ]
+}

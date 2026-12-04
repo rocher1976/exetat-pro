@@ -1,0 +1,205 @@
+{
+ "answers": [
+  {
+   "id": "FRAN-001",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-002",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-003",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-004",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-005",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-006",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-007",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-008",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-009",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-010",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-011",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-012",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-013",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-014",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-015",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-016",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-017",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-018",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-019",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-020",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-021",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-022",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-023",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-024",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-025",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-026",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-027",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-028",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-029",
+   "answer": 3,
+   "confidence": "medium",
+   "note": "embarquer (en-+barque+-er); malheureux is malheur+-eux (suffixal derivation of a compound), not parasynthetic, though some textbooks may treat it so."
+  },
+  {
+   "id": "FRAN-030",
+   "answer": false,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-031",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-032",
+   "answer": 2,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-033",
+   "answer": 3,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-034",
+   "answer": 4,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-035",
+   "answer": true,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-036",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-037",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-038",
+   "answer": 0,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-039",
+   "answer": 1,
+   "confidence": "high"
+  },
+  {
+   "id": "FRAN-040",
+   "answer": false,
+   "confidence": "high"
+  }
+ ]
+}

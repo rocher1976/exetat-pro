@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { api, ApiError, uuid } from "../api";
 import { getLocale, t, tr } from "../i18n";
 import { RichDoc } from "../components/RichDoc";
-import { AnswerInput, SUPPORTED, type Item } from "../components/AnswerInput";
+import { AnswerInput, LETTERS, SUPPORTED, type Item } from "../components/AnswerInput";
 import { enqueue } from "../outbox";
 
 const fmt = (n: number) => new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 2 }).format(n);
@@ -96,7 +96,7 @@ export function Practice({ nodeId, title, onExit }: { nodeId: string; title: str
               <p className="verdict">{result.correct ? t("practice.correct") : result.fraction > 0 ? t("practice.partial", { pct: Math.round(result.fraction * 100) }) : t("practice.incorrect")}</p>
               {!result.correct && item.type === "numeric" && <p>{t("practice.correctAnswer", { answer: String(result.answerKey.answer).replace(".", ",") + (result.answerKey.unit ? ` ${result.answerKey.unit.accepted[0]}` : "") })}</p>}
               {!result.correct && item.type === "short_text" && <p>{t("practice.correctAnswer", { answer: result.answerKey.accepted[0] })}</p>}
-              {result.optionFeedback.map((f) => <div key={f.id} className="option-feedback"><strong>{f.id}.</strong> <RichDoc doc={f.feedback} /></div>)}
+              {result.optionFeedback.map((f) => <div key={f.id} className="option-feedback"><strong>{LETTERS[(item.config.options ?? []).findIndex((o: any) => o.id === f.id)] ?? f.id}.</strong> <RichDoc doc={f.feedback} /></div>)}
               {result.explanation && <details open><summary>{t("practice.explanation")}</summary><RichDoc doc={result.explanation} /></details>}
               {!result.correct && result.resources.length > 0 && (
                 <div className="resources">
