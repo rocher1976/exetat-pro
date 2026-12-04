@@ -13,7 +13,9 @@
     "seed": "tsx --env-file-if-exists=../../.env src/seed.ts",
     "import:legacy": "tsx --env-file-if-exists=../../.env src/legacy-import.ts",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "demo": "tsx --env-file-if-exists=../../.env src/demo/seed-demo.ts",
+    "demo:papers": "tsx src/demo/papers.ts"
   },
   "dependencies": {
     "@exetat/content": "workspace:*",
