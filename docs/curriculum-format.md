@@ -29,3 +29,12 @@ Rules:
 - To retire a node, set `effectiveTo` (planned). Never delete a node that questions point to.
 
 See `packages/db/seed/sample-curriculum.json` for a complete example (sample data).
+
+## Competence-based programmes (7e–8e EB)
+
+The new programmes are organised as competences → families of situations → essential knowledge, one document per year. They import with no schema change:
+- unit = competence (with `level` 7EB or 8EB)
+- topic = family of situations
+- objective = essential knowledge (`meta.knowledgeType`, `meta.officialCode`)
+
+See [curriculum-research.md](curriculum-research.md).

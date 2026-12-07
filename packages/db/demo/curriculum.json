@@ -7,21 +7,53 @@
    "fr": "[DÉMO] Programme de démonstration (fictif)",
    "en": "[DEMO] Demonstration programme (fictional)"
   },
-  "effectiveFrom": "2026-09-01"
+  "effectiveFrom": "2026-09-01",
+  "description": {
+   "fr": "Programme fictif de démonstration. Structure inspirée de documents publics (UNESCO-BIE 2018, PEQPESU) : cycle terminal de l'éducation de base (7e–8e) et humanités (1re–4e) en sections et options. Coefficients et objectifs non officiels.",
+   "en": "Fictional demo programme. Structure informed by public documents (UNESCO-IBE 2018, PEQPESU): terminal cycle of basic education (7th–8th) and humanités (1st–4th) in sections and options. Coefficients and objectives are not official."
+  }
  },
  "levels": [
+  {
+   "code": "7EB",
+   "title": {
+    "fr": "[DÉMO] 7e année de l'éducation de base (CTEB)",
+    "en": "[DEMO] Year 7, basic education (terminal cycle)"
+   }
+  },
+  {
+   "code": "8EB",
+   "title": {
+    "fr": "[DÉMO] 8e année de l'éducation de base (CTEB)",
+    "en": "[DEMO] Year 8, basic education (terminal cycle)"
+   }
+  },
+  {
+   "code": "1H",
+   "title": {
+    "fr": "[DÉMO] 1re Humanités",
+    "en": "[DEMO] Upper secondary, year 1"
+   }
+  },
+  {
+   "code": "2H",
+   "title": {
+    "fr": "[DÉMO] 2e Humanités",
+    "en": "[DEMO] Upper secondary, year 2"
+   }
+  },
   {
    "code": "3H",
    "title": {
     "fr": "[DÉMO] 3e Humanités",
-    "en": "[DEMO] Year 3"
+    "en": "[DEMO] Upper secondary, year 3"
    }
   },
   {
    "code": "4H",
    "title": {
     "fr": "[DÉMO] 4e Humanités",
-    "en": "[DEMO] Year 4"
+    "en": "[DEMO] Upper secondary, year 4"
    }
   }
  ],
@@ -97,6 +129,77 @@
     },
     {
      "subject": "HIST",
+     "coefficient": 1
+    }
+   ]
+  },
+  {
+   "code": "LIT",
+   "title": {
+    "fr": "[DÉMO] Section littéraire",
+    "en": "[DEMO] Literary section"
+   },
+   "subjects": [
+    {
+     "subject": "FRAN",
+     "coefficient": 1
+    },
+    {
+     "subject": "HIST",
+     "coefficient": 1
+    },
+    {
+     "subject": "MATH",
+     "coefficient": 1
+    }
+   ]
+  },
+  {
+   "code": "PED",
+   "title": {
+    "fr": "[DÉMO] Section pédagogique",
+    "en": "[DEMO] Teacher-training section"
+   },
+   "subjects": [
+    {
+     "subject": "FRAN",
+     "coefficient": 1
+    },
+    {
+     "subject": "MATH",
+     "coefficient": 1
+    },
+    {
+     "subject": "HIST",
+     "coefficient": 1
+    },
+    {
+     "subject": "BIO",
+     "coefficient": 1
+    }
+   ]
+  },
+  {
+   "code": "TECH",
+   "title": {
+    "fr": "[DÉMO] Section technique",
+    "en": "[DEMO] Technical section"
+   }
+  },
+  {
+   "code": "TECH-COM",
+   "title": {
+    "fr": "[DÉMO] Option commerciale",
+    "en": "[DEMO] Commercial option"
+   },
+   "parent": "TECH",
+   "subjects": [
+    {
+     "subject": "FRAN",
+     "coefficient": 1
+    },
+    {
+     "subject": "MATH",
      "coefficient": 1
     }
    ]
