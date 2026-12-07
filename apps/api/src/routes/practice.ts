@@ -25,7 +25,7 @@ function feedbackFor(v: any, response: any) {
 
 async function resourcesFor(tx: Tx, versionId: string) {
   return (await tx.query(
-    `SELECT DISTINCT r.id, r.kind, r.title, r.url, r.approx_bytes, n.code AS objective_code, n.title AS objective_title
+    `SELECT DISTINCT r.id, r.kind, r.title, r.url, r.body, r.approx_bytes, n.code AS objective_code, n.title AS objective_title
      FROM question_objectives qo
      JOIN resource_objectives ro ON ro.objective_id = qo.objective_id
      JOIN resources r ON r.id = ro.resource_id AND r.status = 'PUBLISHED'
@@ -119,7 +119,7 @@ export async function practiceRoutes(app: FastifyInstance) {
         fraction: Number(stored.fraction), correct: stored.correct, pointsAwarded: Number(stored.points_awarded), maxPoints: Number(v.points),
         detail: s.detail ?? null, replay: !ins.rowCount,
         ...feedbackFor(v, body.response),
-        resources: await resourcesFor(tx, v.id),   // "Revoir cette notion"
+        resources: prerender(await resourcesFor(tx, v.id)),   // "Revoir cette notion"
       };
     });
   });

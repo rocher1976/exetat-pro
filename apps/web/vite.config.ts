@@ -8,9 +8,13 @@ const csp = (): Plugin => ({
   transformIndexHtml: (html) => html.replace("<head>", `<head>\n    <meta http-equiv="Content-Security-Policy" content="${CSP}" />`),
 });
 
+const STATIC = process.env.VITE_STATIC === "1";
+
 export default defineConfig({
-  plugins: [react(), csp()],
+  // Static demo: relative paths, and no CSP meta (the hosting page sets its own policy).
+  base: STATIC ? "./" : "/",
+  plugins: STATIC ? [react()] : [react(), csp()],
   server: { port: 5173, proxy: { "/api": { target: "http://localhost:3000", rewrite: (p) => p.replace(/^\/api/, "") } } },
   preview: { port: 4173, proxy: { "/api": { target: "http://localhost:3000", rewrite: (p) => p.replace(/^\/api/, "") } } },
-  build: { target: "es2019", sourcemap: true },   // older Android WebViews
+  build: STATIC ? { target: "es2019", outDir: "dist-static", sourcemap: false } : { target: "es2019", sourcemap: true },   // older Android WebViews
 });

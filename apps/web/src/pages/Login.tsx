@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { api, ApiError } from "../api";
 import { t } from "../i18n";
 
@@ -7,6 +7,16 @@ export function Login({ onDone }: { onDone: () => void }) {
   const [f, setF] = useState({ classCode: "", username: "", password: "", email: "" });
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [demo, setDemo] = useState<Awaited<ReturnType<typeof import("../static/mock").demoAccounts>> | null>(null);
+  useEffect(() => { if (import.meta.env.VITE_STATIC) import("../static/mock").then((m) => m.demoAccounts()).then(setDemo).catch(() => {}); }, []);
+  async function quick(kind: "teacher" | "student", a: { email?: string; classCode?: string; username?: string }) {
+    setBusy(true); setError(null);
+    try {
+      if (kind === "teacher") await api("/auth/login", { body: { email: a.email, password: demo!.passwords.staff } });
+      else await api("/auth/student-login", { body: { classCode: a.classCode, username: a.username, password: demo!.passwords.student } });
+      onDone();
+    } catch { setError(t("error.generic")); } finally { setBusy(false); }
+  }
   const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value });
 
   async function submit(e: FormEvent) {
@@ -48,6 +58,19 @@ export function Login({ onDone }: { onDone: () => void }) {
         {error && <p className="error" role="alert">{error}</p>}
         <button className="primary" disabled={busy}>{t("login.submit")}</button>
       </form>
+      {demo && (
+        <section className="card demo-accounts">
+          <h3>{t("demo.accounts")}</h3>
+          <p className="muted small">{t("demo.accountsHelp", { pw: demo.passwords.staff, pin: demo.passwords.student })}</p>
+          <h4>{t("login.staff")}</h4>
+          <ul className="rows">{demo.teachers.slice(0, 3).map((a) => (
+            <li key={a.email}><div><strong>{a.email}</strong><br /><small className="muted">{a.label}</small></div>
+              <button disabled={busy} onClick={() => quick("teacher", a)}>{t("demo.enter")}</button></li>))}</ul>
+          <h4>{t("login.student")}</h4>
+          <ul className="rows">{demo.students.slice(0, 3).map((a) => (
+            <li key={a.classCode + a.username}><div><strong>{a.classCode} · {a.username}</strong><br /><small className="muted">{a.label}</small></div>
+              <button disabled={busy} onClick={() => quick("student", a)}>{t("demo.enter")}</button></li>))}</ul>
+        </section>)}
     </main>
   );
 }

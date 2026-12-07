@@ -3,6 +3,8 @@ export class ApiError extends Error {
 }
 
 export async function api<T = any>(path: string, init: { method?: string; body?: unknown } = {}): Promise<T> {
+  // Static demo build: the API runs inside the browser on a snapshot of the demo data.
+  if (import.meta.env.VITE_STATIC) return (await import("./static/mock")).handle(path, init) as Promise<T>;
   let res: Response;
   try {
     res = await fetch(`/api${path}`, {

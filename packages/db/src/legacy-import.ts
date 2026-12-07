@@ -31,9 +31,9 @@ export interface LegacyRow {
 
 type Inline = { type: "text"; text: string } | { type: "math"; latex: string };
 
-/** Split "$x^2$ et du texte" into text + math inline nodes; strips any HTML tags. */
+/** Split "$x^2$ et du texte" into text + math inline nodes; strips HTML tags (but keeps comparisons like "pH < 7"). */
 export function richInline(raw: string): Inline[] {
-  const clean = raw.replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
+  const clean = raw.replace(/<\/?[a-zA-Z][a-zA-Z0-9]*(\s[^<>]*)?\/?>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
   const out: Inline[] = [];
   const re = /\$([^$]+)\$|\\\((.+?)\\\)/g;
   let last = 0, m: RegExpExecArray | null;

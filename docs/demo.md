@@ -40,6 +40,18 @@ Class codes follow `DM` + school (K Kinshasa, L Lubumbashi, G Goma) + class (A, 
 2. **Student:** sign in with class `DMKA23`, then practise. Get an answer wrong to see the worked explanation, feedback on the wrong option, and "Revoir cette notion".
 3. **Paper:** open `packages/db/demo/papers/*.jpg`, the input the transcription workspace (next milestone) will start from.
 
+## Browser-only demo (no server)
+
+The same app can run entirely in the browser on a snapshot of the demo data. That's how the hosted demo page is built:
+
+```bash
+pnpm db:demo
+pnpm --filter @exetat/api export:static   # real API, in-process → apps/web/static-data/demo-data.json
+pnpm --filter @exetat/web build:static    # → apps/web/dist-static (relative paths, no service worker)
+```
+
+In this build, `apps/web/src/static/mock.ts` answers the API routes from the snapshot, using the same scoring code. The sign-in screen lists one-click demo accounts. Nothing is saved: reloading the page starts over.
+
 ## Limits
 
 - The generated content is believable but not validated by teachers.

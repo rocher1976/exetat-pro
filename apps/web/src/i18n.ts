@@ -65,6 +65,9 @@ const fr = {
   "report.showAll": "Voir les {n} notions",
   "report.showLess": "Réduire",
   "demo.banner": "Données de démonstration : programme, écoles, élèves et questions sont fictifs.",
+  "demo.accounts": "Comptes de démonstration",
+  "demo.accountsHelp": "Entrez en un clic, ou tapez-les ci-dessus (mot de passe enseignant : {pw} · PIN élève : {pin}). Rien n'est enregistré.",
+  "demo.enter": "Entrer",
 } as const;
 export type Key = keyof typeof fr;
 
@@ -129,6 +132,9 @@ const en: Record<Key, string> = {
   "report.showAll": "Show all {n} objectives",
   "report.showLess": "Show less",
   "demo.banner": "Demo data: the programme, schools, students and questions are fictional.",
+  "demo.accounts": "Demo accounts",
+  "demo.accountsHelp": "Sign in with one click, or type them above (teacher password: {pw} · student PIN: {pin}). Nothing is saved.",
+  "demo.enter": "Enter",
 };
 
 const dicts = { fr, en } as const;

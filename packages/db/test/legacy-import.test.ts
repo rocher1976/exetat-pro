@@ -16,6 +16,10 @@ describe("legacy MongoDB mapping", () => {
   it("turns $…$ into math and strips HTML", () => {
     expect(richInline("Soit <b>$x^2$</b> pour x>0")).toEqual([{ type: "text", text: "Soit " }, { type: "math", latex: "x^2" }, { type: "text", text: " pour x>0" }]);
   });
+  it("keeps inequalities while stripping real tags", () => {
+    expect(richInline("Si pH < 7, alors $[H^+] > [OH^-]$ <br/>fin")).toEqual([
+      { type: "text", text: "Si pH < 7, alors " }, { type: "math", latex: "[H^+] > [OH^-]" }, { type: "text", text: " fin" }]);
+  });
   it("maps official rows with year to OFFICIAL_EXETAT drafts", () => {
     const r = mapLegacyRow({ question: "1+1 ?", options: ["1", "2", "3", "4"], correctAnswer: "B", points: 1, category: "Math", section: "Scientifique", year: 2019 }, { Math: ["MATH.4H.ANA.01"] });
     expect(r.ok && r.q.source).toEqual({ kind: "OFFICIAL_EXETAT", year: 2019, trackCode: "Scientifique" });

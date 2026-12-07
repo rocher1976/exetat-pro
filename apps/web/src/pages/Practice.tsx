@@ -15,7 +15,7 @@ interface Result {
   explanation: any;
   answerKey: Record<string, any>;
   optionFeedback: { id: string; feedback: any }[];
-  resources: { id: string; kind: string; title: Record<string, string>; url: string | null; objective_title: Record<string, string>; approx_bytes: number | null }[];
+  resources: { id: string; kind: string; title: Record<string, string>; url: string | null; body?: any; objective_title: Record<string, string>; approx_bytes: number | null }[];
 }
 
 export function Practice({ nodeId, title, onExit }: { nodeId: string; title: string; onExit: () => void }) {
@@ -103,8 +103,10 @@ export function Practice({ nodeId, title, onExit }: { nodeId: string; title: str
                   <h3>{t("practice.review")}</h3>
                   <ul>{result.resources.map((r) => (
                     <li key={r.id}>
-                      {r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer">{tr(r.title)}</a> : <span>{tr(r.title)}</span>}
-                      <small className="muted"> · {tr(r.objective_title)}{r.approx_bytes ? ` · ${Math.max(1, Math.round(r.approx_bytes / 1024))} Ko` : ""}</small>
+                      {r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer">{tr(r.title)}</a>
+                        : r.body ? <details><summary>{tr(r.title)}</summary><RichDoc doc={r.body} /></details>
+                        : <span>{tr(r.title)}</span>}
+                      <small className="muted"> {tr(r.objective_title)}{r.approx_bytes ? ` · ${Math.max(1, Math.round(r.approx_bytes / 1024))} Ko` : ""}</small>
                     </li>))}
                   </ul>
                 </div>)}

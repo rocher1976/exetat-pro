@@ -51,3 +51,5 @@ input:not([type=radio]):not([type=checkbox]) { display: block; width: 100%; marg
 .rows li:first-child { border-top: none; } .rows .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .meter { display: inline-block; width: 70px; height: 8px; background: var(--line); border-radius: 4px; vertical-align: middle; margin-right: 6px; overflow: hidden; }
 .meter .fill { display: block; height: 100%; border-radius: 4px; } .fill.good { background: var(--ok); } .fill.mid { background: #d97706; } .fill.low { background: var(--ko); }
+.demo-accounts h4 { margin: 14px 0 4px; font-size: .95rem; } .demo-accounts .rows li { align-items: center; } .demo-accounts .rows button { flex: none; }
+.resources details summary { font-weight: 500; } .resources details .rich { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }

@@ -8,7 +8,7 @@ import { getLocale } from "./i18n";
 
 document.documentElement.lang = getLocale();
 createRoot(document.getElementById("root")!).render(<StrictMode><App /></StrictMode>);
-startOutbox();
-if ("serviceWorker" in navigator && import.meta.env.PROD) {
+if (!import.meta.env.VITE_STATIC) startOutbox();
+if ("serviceWorker" in navigator && import.meta.env.PROD && !import.meta.env.VITE_STATIC) {
   window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
 }
